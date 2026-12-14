@@ -8,6 +8,7 @@ BLENDER=${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}
 ZIEL=docs/bauanleitung
 
 "$PY" werkzeug/bauanleitung/schrauben.py "$ZIEL/schrauben.json"
+"$PY" werkzeug/bauanleitung/deck_kette.py        # Deck-Schrauben (M3 bis in die Grundplatte) anhängen
 case " $* " in
   *" ohne-blender "*) echo "Blender übersprungen" ;;
   *)

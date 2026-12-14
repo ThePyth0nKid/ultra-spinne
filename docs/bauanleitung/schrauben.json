@@ -3650,6 +3650,85 @@
      "klemm_mm": 4.1
     }
    ]
+  },
+  {
+   "mutter_in": "base__base",
+   "kette": [
+    "top_stiffeners__top_stiffeners",
+    "rumpf__huelsen",
+    "rumpf__deck"
+   ],
+   "servolasche": false,
+   "klemm_mm": 29.38,
+   "loch_tief_mm": 8.0,
+   "laenge_mm": 35,
+   "kopf": "Zylinderkopf (DIN 912)",
+   "herkunft": "deck_kette.py: Strahlen durch den Zwilling (Kopf in der Deck-Senkung bis ruthex-Einsatz der Grundplatte)",
+   "anzahl": 4,
+   "einzeln": [
+    {
+     "ort": [
+      32.6,
+      58.0,
+      14.0
+     ],
+     "raus": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "klemm_mm": 29.38
+    },
+    {
+     "ort": [
+      -32.6,
+      58.0,
+      14.0
+     ],
+     "raus": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "klemm_mm": 29.38
+    },
+    {
+     "ort": [
+      32.6,
+      -58.0,
+      14.0
+     ],
+     "raus": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "klemm_mm": 29.38
+    },
+    {
+     "ort": [
+      -32.6,
+      -58.0,
+      14.0
+     ],
+     "raus": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "klemm_mm": 29.38
+    }
+   ],
+   "ort": [
+    32.6,
+    58.0,
+    14.0
+   ],
+   "raus": [
+    0.0,
+    0.0,
+    1.0
+   ]
   }
  ]
 }

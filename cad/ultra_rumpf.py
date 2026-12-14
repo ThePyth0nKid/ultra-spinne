@@ -17,7 +17,11 @@ HIER = Path(__file__).resolve().parent.parent
 # ---------------- Feste Maße ----------------
 Z_STEIF = 14.6                     # Oberkante obere Versteifung
 DECK_U, DECK_O = 34.0, 38.0        # Deckplatte (Hüftbügel bauen bis z 31)
-BEIN_P = [(34.3, 56.6), (-34.3, 56.6), (34.3, -59.4), (-34.3, -59.4)]   # Gewindelöcher der oberen Versteifung (aus URDF-Lage)
+# Befestigung Deck: lange M3 von oben → Deck → Hülse → obere Versteifung (Senkung Ø 5,66 + Ø 3,25 durch, sonst für ihre
+# eigenen M3×10) → ruthex-Einsatz der Grundplatte. Lage am 14.12.2026 im Zwilling aus dem Versteifungs-STL gemessen
+# (Kreisausgleich durch den Taschenrand, alle 4 Ecken gleich): x = ±32,62 (Welt-y ±58,0 = Rumpf-y 56,6 / −59,4).
+# Vorher ±34,3 „aus URDF“: 1,7 mm daneben, Hülse berührte den Hüftservo (0,0 mm), jetzt 0,85 mm frei.
+BEIN_P = [(32.62, 56.6), (-32.62, 56.6), (32.62, -59.4), (-32.62, -59.4)]
 HUELSE_D, HUELSE_BOHR = 6.4, 3.4      # neben den Servo-Ecken nur ~3,9 mm Platz -> schlanke Hülse
 
 JETSON_MITTE = (0.0, 5.0)          # Lochbild-Mitte; Platine auf 8-mm-Bolzen

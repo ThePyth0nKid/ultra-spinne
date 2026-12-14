@@ -1,0 +1,51 @@
+{
+ "ziel": "welle10_deck_v3.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "deck_v3",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 21105,
+   "hoehe_mm": 12.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 5.4 mm frei, 15 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 5.4 mm frei, 15 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 5.4 mm frei, 15 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 5.4 mm frei, 15 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.2 mm frei, 21 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.2 mm frei, 21 mm² in 2.0 mm Höhe"
+    }
+   ]
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "gelb",
+   "text": "Brücken 5–10 mm ohne Stützen (deck_v3): Unterseite wird rau, Funktion prüfen"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle10_deck_v3.pruefung.png",
+ "sha256": "9f2d37ea4125aaf770fc10e5bed8539b2d6174d69d5ff7406a821e6201400683"
+}

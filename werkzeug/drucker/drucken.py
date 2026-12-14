@@ -35,7 +35,7 @@ sn = seriennummer()
 befehl = {"print": {"sequence_id": "1", "command": "project_file", "param": "Metadata/plate_1.gcode",
           "url": f"ftp:///{datei.name}", "file": datei.name, "md5": md5, "subtask_name": datei.stem.replace(".gcode", ""),
           "project_id": "0", "profile_id": "0", "task_id": "0", "subtask_id": "0",
-          "use_ams": True, "ams_mapping": [fach], "timelapse": False, "bed_type": "auto",
+          "use_ams": True, "ams_mapping": [fach], "timelapse": True, "bed_type": "auto",
           "bed_levelling": True, "bed_leveling": True, "flow_cali": True, "vibration_cali": False, "layer_inspect": True}}
 antwort = {}
 def on_connect(c, u, f, rc, props=None):

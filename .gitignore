@@ -9,3 +9,5 @@ __pycache__/
 _*.stl
 modell/
 docs/fotos/kontakt_*.jpg
+druck/**/kamera/minute/
+druck/**/zeitraffer.mp4

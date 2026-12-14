@@ -196,19 +196,18 @@
    "quelle": "eigen",
    "stl": "teile/eigen/huelsen.stl",
    "bild": "bilder/teile/huelsen.jpg",
-   "hinweis": "gedruckt 25.11. (Rumpf d1)"
+   "hinweis": "gedruckt 25.11. (Rumpf d1); lose Röhrchen, Lage bestimmt das Deck"
   },
   {
-   "id": "deck_v2",
-   "name": "Deck V2 (Jetson 86 × 58)",
+   "id": "deck_v3",
+   "name": "Deck V3 (Jetson 86 × 58, Befestigung ±32,6)",
    "anzahl": 1,
    "gedruckt": 0,
-   "status": "wartet",
-   "wartet_auf": "Kollisionsprüfung Hülsen × Hüftservo-Ecken",
+   "status": "bereit",
    "quelle": "eigen",
-   "stl": "",
+   "stl": "druck/welle10/deck_v3/deck_v3.stl",
    "bild": "bilder/teile/deck_v1.jpg",
-   "hinweis": "Deck V1 (25.11.) hat das alte Lochbild 83 × 56,7"
+   "hinweis": "V2 (13.12.) hatte die 4 Befestigungslöcher 1,7 mm daneben (x ±34,3 statt ±32,62) → V3, Welle 10"
   },
   {
    "id": "jetson_lehre",
@@ -313,9 +312,10 @@
    "status": "gekauft"
   },
   {
-   "id": "m3x25",
-   "name": "Zylinderschraube M3×25 (Deck)",
-   "status": "fehlt"
+   "id": "m3x35",
+   "name": "Zylinderschraube M3×35 (DIN 912, Deck → Grundplatte)",
+   "status": "fehlt",
+   "hinweis": "berechnet 14.12.: Klemmlänge 29,4 mm (Deck 2,8 + Hülse 19,4 + Versteifung bis Grundplatte), 5,6 mm im ruthex-Einsatz"
   },
   {
    "id": "em45",
@@ -349,6 +349,27 @@
   {
    "id": "kapton",
    "name": "Kaptonband",
+   "status": "fehlt"
+  },
+  {
+   "id": "m25x16",
+   "name": "Zylinderschraube M2,5×16 (Jetson)",
+   "status": "fehlt",
+   "hinweis": "Platine 1,6 + Bolzen 8 + Deck bis Mutter 1,6 = 11,2 mm Klemmlänge"
+  },
+  {
+   "id": "m25x14",
+   "name": "Zylinderschraube M2,5×14 (Servo2040)",
+   "status": "fehlt"
+  },
+  {
+   "id": "m25mutter",
+   "name": "Mutter M2,5 (DIN 934, SW 5)",
+   "status": "fehlt"
+  },
+  {
+   "id": "abst_m25x5",
+   "name": "Abstandshülse M2,5 × 5 mm (Servo2040 unter dem Deck)",
    "status": "fehlt"
   }
  ],
@@ -1038,8 +1059,9 @@
      ],
      "tun": [
       "Mikroschalter anlöten, Adern in den verdeckten Kanal der Halbschale.",
-      "Halbschalen um die Tibia-Spitze, Schalter mit den 2 Filament-Stiften sichern.",
-      "Rahmen auf die Stahlstange, Stange durchs Querloch."
+      "Schalter auf die 2 angedruckten Zapfen der linken Halbschale schieben, rechte Halbschale darauf, um die Tibia-Spitze legen.",
+      "Tibia-Querloch mit einem Stück 1,75-mm-Filament sichern.",
+      "Stange 15,9 mm in den Rahmen kleben (Sekundenkleber), Feder auf die Stange, Rahmen von unten einsetzen: die Stange gleitet in der Brücke."
      ],
      "warum": "Der Schalter meldet, wann der Fuß den Boden berührt – so weiß die Spinne, ob sie wirklich steht.",
      "pruefen": [
@@ -1060,7 +1082,10 @@
        18,
        1.4
       ]
-     }
+     },
+     "fallen": [
+      "Die 2 Opferrippen im Rahmenfenster vorher seitlich herausdrücken."
+     ]
     },
     {
      "id": "B8",
@@ -1295,12 +1320,12 @@
      ],
      "tun": [
       "Versteifung von oben auf die Servos.",
-      "4 × M3×10 durch die Versteifung in die 4 oberen Muttern der Grundplatte.",
-      "Beim Deck (D1) kommen diese 4 Schrauben wieder heraus und werden durch lange M3×25 ersetzt."
+      "4 × M3×10 von oben in die Senkungen der Versteifung, bis in die ruthex-Einsätze der Grundplatte.",
+      "Beim Deck (D1) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt."
      ],
      "warum": "Sie klemmt die Servos von oben – zusammen mit der unteren wird der Körper steif.",
      "fallen": [
-      "Lage der 4 Löcher gegen Deck/Hülsen noch nicht nachgemessen (stand.md)."
+      "Die Senkungen nehmen den Schraubenkopf ganz auf; später stehen dort die Hülsen des Decks."
      ],
      "pruefen": [
       "Liegt auf den Servos auf."
@@ -1389,21 +1414,13 @@
    "schritte": [
     {
      "id": "D1",
-     "titel": "Hülsen, Deck, Jetson, Servo2040",
+     "titel": "Deck vormontieren: Servo2040 darunter",
      "mal": 1,
-     "status": "geplant",
-     "wartet_auf": "Deck V2",
+     "status": "wartet",
+     "wartet_auf": "Deck V3 (Welle 10), M2,5-Schrauben und Abstandshülsen",
      "teile": [
       [
-       "huelsen",
-       4
-      ],
-      [
-       "deck_v2",
-       1
-      ],
-      [
-       "jetson",
+       "deck_v3",
        1
       ],
       [
@@ -1413,7 +1430,15 @@
      ],
      "kleinteile": [
       [
-       "m3x25",
+       "m25x14",
+       4
+      ],
+      [
+       "abst_m25x5",
+       4
+      ],
+      [
+       "m25mutter",
        4
       ]
      ],
@@ -1421,15 +1446,150 @@
       "inbus"
      ],
      "tun": [
-      "Hülsen auf die 4 Löcher der oberen Versteifung, Deck auflegen, verschrauben.",
-      "Jetson auf die 8-mm-Bolzen (Lochbild 86 × 58), Servo2040 unter das Deck."
+      "Deck umgedreht auf den Tisch legen (Unterseite nach oben).",
+      "M2,5×14 von oben durch die 4 Langlöcher stecken, auf der Unterseite je eine Abstandshülse 5 mm aufstecken.",
+      "Servo2040 mit den Bauteilen zum Deck aufsetzen, Muttern M2,5 aufdrehen.",
+      "In den Langlöchern so schieben, dass das USB-Kabel zum Jetson hinten durch die Kabelöffnung passt."
      ],
-     "warum": "Das Deck trägt das Gehirn der Spinne.",
+     "warum": "Die Servo2040 steuert alle 18 Servos. Unter dem Deck ist sie geschützt und nah an den Servokabeln.",
      "fallen": [
-      "Hülsen dürfen die Ecken der Hüftservos nicht treffen – erst nach der Kollisionsprüfung drucken."
+      "Ohne Abstandshülsen drücken die Bauteile der Platine gegen das Deck."
      ],
      "pruefen": [
-      "Jetson sitzt auf allen 4 Bolzen."
+      "Platine hängt frei, nichts berührt das Deck."
+     ],
+     "render": {
+      "zeigen": [
+       "rumpf__deck",
+       "rumpf__servo2040"
+      ],
+      "neu": [
+       "rumpf__servo2040"
+      ],
+      "verstecken": [
+       "base__*",
+       "leg_*",
+       "*stiffeners*",
+       "battery*",
+       "rumpf__huelsen"
+      ],
+      "fokus": [
+       "rumpf__deck",
+       "rumpf__servo2040"
+      ],
+      "kamera": [
+       180,
+       -60,
+       1.3
+      ]
+     }
+    },
+    {
+     "id": "D2",
+     "titel": "Deck vormontieren: Jetson darauf",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "D1 und M2,5-Schrauben",
+     "teile": [
+      [
+       "deck_v3",
+       1
+      ],
+      [
+       "jetson",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m25x16",
+       4
+      ],
+      [
+       "m25mutter",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Je eine Mutter M2,5 in die 4 Sechskant-Taschen auf der Unterseite des Decks drücken.",
+      "Deck wenden, Jetson auf die 4 Bolzen (Lochbild 86 × 58) setzen.",
+      "M2,5×16 von oben durch Platine und Bolzen in die Muttern."
+     ],
+     "warum": "Die Bolzen halten die Platine 8 mm über dem Deck: Luft für Kühlung und Kabel darunter.",
+     "fallen": [
+      "Die Funkantennen-Kabel unter dem Jetson nicht einklemmen."
+     ],
+     "pruefen": [
+      "Jetson sitzt auf allen 4 Bolzen, Platine biegt sich nicht."
+     ],
+     "render": {
+      "zeigen": [
+       "rumpf__jetson"
+      ],
+      "neu": [
+       "rumpf__jetson"
+      ],
+      "verstecken": [
+       "base__*",
+       "leg_*",
+       "*stiffeners*",
+       "battery*",
+       "rumpf__huelsen"
+      ],
+      "fokus": [
+       "rumpf__deck",
+       "rumpf__jetson"
+      ],
+      "kamera": [
+       30,
+       40,
+       1.4
+      ]
+     }
+    },
+    {
+     "id": "D3",
+     "titel": "Fertiges Deck auf die Spinne: 4 lange Schrauben bis in die Grundplatte",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "Deck V3 (Welle 10) und M3×35",
+     "teile": [
+      [
+       "huelsen",
+       4
+      ],
+      [
+       "deck_v3",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x35",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Eine der 4 Schrauben M3×10 der oberen Versteifung (C4) herausdrehen.",
+      "Hülse auf die frei gewordene Senkung stellen, vormontiertes Deck (mit Jetson und Servo2040) darauflegen.",
+      "M3×35 von oben durch Deck und Hülse, durch die Versteifung bis in den ruthex-Einsatz der Grundplatte, nur leicht anziehen.",
+      "Die nächste Ecke genauso, immer nur eine Schraube auf einmal tauschen. Zum Schluss alle 4 über Kreuz festziehen."
+     ],
+     "warum": "Eine lange Schraube hält Deck, Hülse, Versteifung und Grundplatte zusammen. Darum tauschen wir die kurzen Schrauben der Versteifung gegen lange.",
+     "fallen": [
+      "Nie alle 4 kurzen Schrauben gleichzeitig lösen: Die Versteifung hält die Hüftservos.",
+      "Deck V2 passt nicht: Dort sitzen die Löcher 1,7 mm daneben (x ±34,3), deshalb Deck V3.",
+      "Zwischen Hülse und Hüftservo bleiben nur 0,85 mm: Hülse senkrecht halten, nicht kippen."
+     ],
+     "pruefen": [
+      "Deck liegt auf allen 4 Hülsen plan auf, nichts wackelt.",
+      "Schraubenkopf steckt ganz in der Senkung des Decks."
      ],
      "render": {
       "zeigen": [
@@ -1446,18 +1606,20 @@
       ],
       "fokus": [
        "base__base",
-       "rumpf__deck",
-       "rumpf__jetson"
+       "rumpf__deck"
       ],
       "kamera": [
        30,
        35,
        1.6
       ]
-     }
+     },
+     "schrauben": [
+      "base__base>rumpf__deck"
+     ]
     },
     {
-     "id": "D2",
+     "id": "D4",
      "titel": "Strom und erster Test",
      "mal": 1,
      "status": "geplant",

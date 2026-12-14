@@ -11,7 +11,7 @@ Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jed
 - **A Vorbereitung** – Drucken, Muttern setzen, Servos kalibrieren: [A1](#a1-teile-drucken), [A2](#a2-muttern-in-den-femur), [A3](#a3-muttern-in-die-tibia), [A4](#a4-muttern-in-halter-a), [A5](#a5-muttern-in-die-grundplatte), [A6](#a6-servos-kalibrieren-und-beschriften), [A7](#a7-servo-deckel-mit-lager)
 - **B Ein Bein bauen** – 6-mal: zwei Servos im Femur, drei Joche, Tibia, Fuß: [B1](#b1-femur--und-tibia-servo-vorbereiten), [B2](#b2-beide-servos-in-den-femur), [B3](#b3-tibia-joch-an-den-tibia-servo), [B4](#b4-tibia-an-das-tibia-joch), [B5](#b5-femur-joch-an-den-femur-servo), [B6](#b6-coxa-halter-an-das-femur-joch), [B7](#b7-fuß-a-an-die-tibia-spitze), [B8](#b8-bein-prüfen)
 - **C Körper** – Hüftservos, Beine, Versteifungen: [C1](#c1-hüftservos-von-unten-in-die-grundplatte), [C2](#c2-beine-an-die-hüftservos), [C3](#c3-untere-versteifung-von-unten), [C4](#c4-obere-versteifung-von-oben), [C5](#c5-akkuhalter-nur-mit-vorlage-akku)
-- **D Elektronik** – Deck, Jetson, Servo2040, Strom: [D1](#d1-hülsen-deck-jetson-servo2040), [D2](#d2-strom-und-erster-test)
+- **D Elektronik** – Deck, Jetson, Servo2040, Strom: [D1](#d1-deck-vormontieren-servo2040-darunter), [D2](#d2-deck-vormontieren-jetson-darauf), [D3](#d3-fertiges-deck-auf-die-spinne-4-lange-schrauben-bis-in-die-grundplatte), [D4](#d4-strom-und-erster-test)
 - **E Hülle und Kopf** – Vorderkörper, Hinterleib, Schwenk-Neige-Kopf, Riss-Licht: [E1](#e1-rumpf-und-kopf)
 - **F Inbetriebnahme** – Kalibrierwerte, Aufstehen, erster Schritt: [F1](#f1-kalibrierwerte-eintragen-und-aufstehen)
 
@@ -36,8 +36,8 @@ Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jed
 | <img src="bilder/teile/zeiger.jpg" width="140"> | **Zeiger** | 2 | 0 | bereit zum Druck | – | [STL](../../teile/eigen/zeiger.stl) |
 | <img src="bilder/teile/fuss_a_rahmen.jpg" width="140"> | **Fuß A Kralle – Rahmen**<br>Probe Welle 3 wartet auf Freigabe | 6 | 0 | bereit zum Druck | – | [STL](../../teile/eigen/fuss_A_rahmen.stl) |
 | <img src="bilder/teile/fuss_a_halter.jpg" width="140"> | **Fuß A Kralle – Halbschalen links/rechts** | 12 | 0 | bereit zum Druck | – | [STL](../../teile/eigen/fuss_A_halter_links.stl) |
-| <img src="bilder/teile/huelsen.jpg" width="140"> | **Hülsen Ø 6,4 (Deck-Auflage)**<br>gedruckt 25.11. (Rumpf d1) | 4 | 4 | liegt bereit | – | [STL](../../teile/eigen/huelsen.stl) |
-| <img src="bilder/teile/deck_v1.jpg" width="140"> | **Deck V2 (Jetson 86 × 58)**<br>Deck V1 (25.11.) hat das alte Lochbild 83 × 56,7 | 1 | 0 | wartet auf Kollisionsprüfung Hülsen × Hüftservo-Ecken | – | – |
+| <img src="bilder/teile/huelsen.jpg" width="140"> | **Hülsen Ø 6,4 (Deck-Auflage)**<br>gedruckt 25.11. (Rumpf d1); lose Röhrchen, Lage bestimmt das Deck | 4 | 4 | liegt bereit | – | [STL](../../teile/eigen/huelsen.stl) |
+| <img src="bilder/teile/deck_v1.jpg" width="140"> | **Deck V3 (Jetson 86 × 58, Befestigung ±32,6)**<br>V2 (13.12.) hatte die 4 Befestigungslöcher 1,7 mm daneben (x ±34,3 statt ±32,62) → V3, Welle 10 | 1 | 0 | bereit zum Druck | – | [STL](../../druck/welle10/deck_v3/deck_v3.stl) |
 | <img src="bilder/teile/jetson_lehre.jpg" width="140"> | **Jetson-Lehre**<br>Lochbild 86 × 58 passt (28.11.) | 1 | 1 | liegt bereit | – | [STL](../../teile/eigen/jetson_lehre.stl) |
 | <img src="bilder/teile/kinn.jpg" width="140"> | **Kinn mit GoPro-Fingern**<br>wird durch den Schwenk-Neige-Kopf ersetzt | 1 | 1 | liegt bereit | – | [STL](../../teile/eigen/kinn.stl) |
 
@@ -62,15 +62,19 @@ Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jed
 | Senkschraube M3×10 (DIN 7991) | – | gekauft, liegt bereit |
 | Senkschraube M3×16 (DIN 7991) – nur für den Vorlage-Akkuhalter | 4 | muss noch gekauft werden |
 | Senkschraube M3×12 (DIN 7991) | 12 | gekauft, liegt bereit |
-| Zylinderschraube M3×25 (Deck) | 4 | muss noch gekauft werden |
+| Zylinderschraube M3×35 (DIN 912, Deck → Grundplatte) – berechnet 14.12.: Klemmlänge 29,4 mm (Deck 2,8 + Hülse 19,4 + Versteifung bis Grundplatte), 5,6 mm im ruthex-Einsatz | 4 | muss noch gekauft werden |
 | Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3) – 300er-Set | 212 | gekauft, liegt bereit |
 | Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0) – für unsere eigenen Teile | – | gekauft, liegt bereit |
 | Kugellager F686ZZ – 12 (Vorlage-Hinweis) bis 18 (Vorlage-Stückliste) | 12 | muss noch gekauft werden |
 | Servohorn 25T aus dem Hebelset – Werkstatt-Teil 47; Hornschrauben am Bau klären | 18 | gekauft, liegt bereit |
 | Stahlstange 2 mm (Fuß) | 6 | gekauft, liegt bereit |
 | Kaptonband | 12 | muss noch gekauft werden |
+| Zylinderschraube M2,5×16 (Jetson) – Platine 1,6 + Bolzen 8 + Deck bis Mutter 1,6 = 11,2 mm Klemmlänge | 4 | muss noch gekauft werden |
+| Zylinderschraube M2,5×14 (Servo2040) | 4 | muss noch gekauft werden |
+| Mutter M2,5 (DIN 934, SW 5) | 8 | muss noch gekauft werden |
+| Abstandshülse M2,5 × 5 mm (Servo2040 unter dem Deck) | 4 | muss noch gekauft werden |
 
-**Einkaufsliste:** Senkschraube M3×16 (DIN 7991) · Zylinderschraube M3×25 (Deck) · Kugellager F686ZZ · Kaptonband
+**Einkaufsliste:** Senkschraube M3×16 (DIN 7991) · Zylinderschraube M3×35 (DIN 912, Deck → Grundplatte) · Kugellager F686ZZ · Kaptonband · Zylinderschraube M2,5×16 (Jetson) · Zylinderschraube M2,5×14 (Servo2040) · Mutter M2,5 (DIN 934, SW 5) · Abstandshülse M2,5 × 5 mm (Servo2040 unter dem Deck)
 
 ## Werkzeug
 
@@ -457,10 +461,15 @@ Status: **wartet auf Fuß-Probe Welle 3** · **6×**
 **Was du tust:**
 
 1. Mikroschalter anlöten, Adern in den verdeckten Kanal der Halbschale.
-2. Halbschalen um die Tibia-Spitze, Schalter mit den 2 Filament-Stiften sichern.
-3. Rahmen auf die Stahlstange, Stange durchs Querloch.
+2. Schalter auf die 2 angedruckten Zapfen der linken Halbschale schieben, rechte Halbschale darauf, um die Tibia-Spitze legen.
+3. Tibia-Querloch mit einem Stück 1,75-mm-Filament sichern.
+4. Stange 15,9 mm in den Rahmen kleben (Sekundenkleber), Feder auf die Stange, Rahmen von unten einsetzen: die Stange gleitet in der Brücke.
 
 **Warum:** Der Schalter meldet, wann der Fuß den Boden berührt – so weiß die Spinne, ob sie wirklich steht.
+
+**Fallen:**
+
+- ⚠️ Die 2 Opferrippen im Rahmenfenster vorher seitlich herausdrücken.
 
 **Prüfen:**
 
@@ -600,14 +609,14 @@ Status: **wartet auf C3**
 **Was du tust:**
 
 1. Versteifung von oben auf die Servos.
-2. 4 × M3×10 durch die Versteifung in die 4 oberen Muttern der Grundplatte.
-3. Beim Deck (D1) kommen diese 4 Schrauben wieder heraus und werden durch lange M3×25 ersetzt.
+2. 4 × M3×10 von oben in die Senkungen der Versteifung, bis in die ruthex-Einsätze der Grundplatte.
+3. Beim Deck (D1) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt.
 
 **Warum:** Sie klemmt die Servos von oben – zusammen mit der unteren wird der Körper steif.
 
 **Fallen:**
 
-- ⚠️ Lage der 4 Löcher gegen Deck/Hülsen noch nicht nachgemessen (stand.md).
+- ⚠️ Die Senkungen nehmen den Schraubenkopf ganz auf; später stehen dort die Hülsen des Decks.
 
 **Prüfen:**
 
@@ -618,6 +627,7 @@ Status: **wartet auf C3**
 | Stück | Schraube | Mutter in | durch | Klemmlänge | Herkunft |
 |---|---|---|---|---|---|
 | 4 | M3×10 Zylinderkopf (DIN 912) | base | top_stiffeners | 3.3 mm | berechnet aus CAD (Lochkette, Servolasche dazwischen) |
+| 4 | M3×35 Zylinderkopf (DIN 912) | base | top_stiffeners, huelsen, deck | 29.38 mm | deck_kette.py: Strahlen durch den Zwilling (Kopf in der Deck-Senkung bis ruthex-Einsatz der Grundplatte) |
 
 </details>
 
@@ -659,33 +669,101 @@ Status: **noch nicht konstruiert – wartet auf Entscheidung Akku: Vorlage-Halte
 
 _Deck, Jetson, Servo2040, Strom_
 
-### D1 Hülsen, Deck, Jetson, Servo2040
+### D1 Deck vormontieren: Servo2040 darunter
 
-Status: **noch nicht konstruiert – wartet auf Deck V2**
+Status: **wartet auf Deck V3 (Welle 10), M2,5-Schrauben und Abstandshülsen**
 
 <img src="bilder/schritte/D1.jpg" width="720">
 <img src="bilder/nah/D1_1.jpg" width="360">
 
 3D mit Zusammenbau-Animation: [`3d/D1.glb`](3d/D1.glb)
 
-**Du brauchst:** 4 × Hülsen Ø 6,4 (Deck-Auflage); 1 × Deck V2 (Jetson 86 × 58); 1 × Jetson Orin Nano Super; 1 × Pimoroni Servo2040; 4 × Zylinderschraube M3×25 (Deck); Werkzeug: Innensechskant 2,5 mm (M3)
+**Du brauchst:** 1 × Deck V3 (Jetson 86 × 58, Befestigung ±32,6); 1 × Pimoroni Servo2040; 4 × Zylinderschraube M2,5×14 (Servo2040); 4 × Abstandshülse M2,5 × 5 mm (Servo2040 unter dem Deck); 4 × Mutter M2,5 (DIN 934, SW 5); Werkzeug: Innensechskant 2,5 mm (M3)
 
 **Was du tust:**
 
-1. Hülsen auf die 4 Löcher der oberen Versteifung, Deck auflegen, verschrauben.
-2. Jetson auf die 8-mm-Bolzen (Lochbild 86 × 58), Servo2040 unter das Deck.
+1. Deck umgedreht auf den Tisch legen (Unterseite nach oben).
+2. M2,5×14 von oben durch die 4 Langlöcher stecken, auf der Unterseite je eine Abstandshülse 5 mm aufstecken.
+3. Servo2040 mit den Bauteilen zum Deck aufsetzen, Muttern M2,5 aufdrehen.
+4. In den Langlöchern so schieben, dass das USB-Kabel zum Jetson hinten durch die Kabelöffnung passt.
 
-**Warum:** Das Deck trägt das Gehirn der Spinne.
+**Warum:** Die Servo2040 steuert alle 18 Servos. Unter dem Deck ist sie geschützt und nah an den Servokabeln.
 
 **Fallen:**
 
-- ⚠️ Hülsen dürfen die Ecken der Hüftservos nicht treffen – erst nach der Kollisionsprüfung drucken.
+- ⚠️ Ohne Abstandshülsen drücken die Bauteile der Platine gegen das Deck.
 
 **Prüfen:**
 
-- [ ] Jetson sitzt auf allen 4 Bolzen.
+- [ ] Platine hängt frei, nichts berührt das Deck.
 
-### D2 Strom und erster Test
+### D2 Deck vormontieren: Jetson darauf
+
+Status: **wartet auf D1 und M2,5-Schrauben**
+
+<img src="bilder/schritte/D2.jpg" width="720">
+<img src="bilder/nah/D2_1.jpg" width="360">
+
+3D mit Zusammenbau-Animation: [`3d/D2.glb`](3d/D2.glb)
+
+**Du brauchst:** 1 × Deck V3 (Jetson 86 × 58, Befestigung ±32,6); 1 × Jetson Orin Nano Super; 4 × Zylinderschraube M2,5×16 (Jetson); 4 × Mutter M2,5 (DIN 934, SW 5); Werkzeug: Innensechskant 2,5 mm (M3)
+
+**Was du tust:**
+
+1. Je eine Mutter M2,5 in die 4 Sechskant-Taschen auf der Unterseite des Decks drücken.
+2. Deck wenden, Jetson auf die 4 Bolzen (Lochbild 86 × 58) setzen.
+3. M2,5×16 von oben durch Platine und Bolzen in die Muttern.
+
+**Warum:** Die Bolzen halten die Platine 8 mm über dem Deck: Luft für Kühlung und Kabel darunter.
+
+**Fallen:**
+
+- ⚠️ Die Funkantennen-Kabel unter dem Jetson nicht einklemmen.
+
+**Prüfen:**
+
+- [ ] Jetson sitzt auf allen 4 Bolzen, Platine biegt sich nicht.
+
+### D3 Fertiges Deck auf die Spinne: 4 lange Schrauben bis in die Grundplatte
+
+Status: **wartet auf Deck V3 (Welle 10) und M3×35**
+
+<img src="bilder/schritte/D3.jpg" width="720">
+<img src="bilder/nah/D3_1.jpg" width="360">
+
+3D mit Zusammenbau-Animation: [`3d/D3.glb`](3d/D3.glb)
+
+**Du brauchst:** 4 × Hülsen Ø 6,4 (Deck-Auflage); 1 × Deck V3 (Jetson 86 × 58, Befestigung ±32,6); 4 × Zylinderschraube M3×35 (DIN 912, Deck → Grundplatte); Werkzeug: Innensechskant 2,5 mm (M3)
+
+**Was du tust:**
+
+1. Eine der 4 Schrauben M3×10 der oberen Versteifung (C4) herausdrehen.
+2. Hülse auf die frei gewordene Senkung stellen, vormontiertes Deck (mit Jetson und Servo2040) darauflegen.
+3. M3×35 von oben durch Deck und Hülse, durch die Versteifung bis in den ruthex-Einsatz der Grundplatte, nur leicht anziehen.
+4. Die nächste Ecke genauso, immer nur eine Schraube auf einmal tauschen. Zum Schluss alle 4 über Kreuz festziehen.
+
+**Warum:** Eine lange Schraube hält Deck, Hülse, Versteifung und Grundplatte zusammen. Darum tauschen wir die kurzen Schrauben der Versteifung gegen lange.
+
+**Fallen:**
+
+- ⚠️ Nie alle 4 kurzen Schrauben gleichzeitig lösen: Die Versteifung hält die Hüftservos.
+- ⚠️ Deck V2 passt nicht: Dort sitzen die Löcher 1,7 mm daneben (x ±34,3), deshalb Deck V3.
+- ⚠️ Zwischen Hülse und Hüftservo bleiben nur 0,85 mm: Hülse senkrecht halten, nicht kippen.
+
+**Prüfen:**
+
+- [ ] Deck liegt auf allen 4 Hülsen plan auf, nichts wackelt.
+- [ ] Schraubenkopf steckt ganz in der Senkung des Decks.
+
+<details><summary>Schrauben aus dem CAD berechnet</summary>
+
+| Stück | Schraube | Mutter in | durch | Klemmlänge | Herkunft |
+|---|---|---|---|---|---|
+| 4 | M3×35 Zylinderkopf (DIN 912) | base | top_stiffeners, huelsen, deck | 29.38 mm | deck_kette.py: Strahlen durch den Zwilling (Kopf in der Deck-Senkung bis ruthex-Einsatz der Grundplatte) |
+
+</details>
+
+### D4 Strom und erster Test
 
 Status: **noch nicht konstruiert – wartet auf Stromplan (docs/kabelplan.md)**
 

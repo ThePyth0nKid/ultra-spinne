@@ -1,0 +1,46 @@
+[
+ {
+  "ecke": [
+   32.62,
+   58.02
+  ],
+  "kopf_z": 43.38,
+  "muendung_z": 14.0,
+  "klemm_mm": 29.38,
+  "laenge_mm": 35,
+  "im_weg": []
+ },
+ {
+  "ecke": [
+   -32.62,
+   58.02
+  ],
+  "kopf_z": 43.38,
+  "muendung_z": 14.0,
+  "klemm_mm": 29.38,
+  "laenge_mm": 35,
+  "im_weg": []
+ },
+ {
+  "ecke": [
+   32.62,
+   -57.98
+  ],
+  "kopf_z": 43.38,
+  "muendung_z": 14.0,
+  "klemm_mm": 29.38,
+  "laenge_mm": 35,
+  "im_weg": []
+ },
+ {
+  "ecke": [
+   -32.62,
+   -57.98
+  ],
+  "kopf_z": 43.38,
+  "muendung_z": 14.0,
+  "klemm_mm": 29.38,
+  "laenge_mm": 35,
+  "im_weg": []
+ }
+]
