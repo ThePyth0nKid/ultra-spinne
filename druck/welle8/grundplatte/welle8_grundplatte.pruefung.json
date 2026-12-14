@@ -1,0 +1,30 @@
+{
+ "ziel": "welle8_grundplatte.gcode.3mf",
+ "ergebnis": "gruen",
+ "teile": [
+  {
+   "teil": "grundplatte_ruthex",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 5180,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "einsatz_probe",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 728,
+   "hoehe_mm": 10.0,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle8_grundplatte.pruefung.png",
+ "sha256": "54be1fbea5ae5d99bdd914146a8f6e1fc082d7fedd0792cdde21b8a0b8c632c4"
+}

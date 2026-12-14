@@ -1,0 +1,46 @@
+{
+ "ziel": "welle5_a_lehren.gcode.3mf",
+ "ergebnis": "gruen",
+ "teile": [
+  {
+   "teil": "lehre_49_5",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1142,
+   "hoehe_mm": 29.6,
+   "funde": []
+  },
+  {
+   "teil": "lehre_48_0",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1097,
+   "hoehe_mm": 29.6,
+   "funde": []
+  },
+  {
+   "teil": "lehre_46_8",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1061,
+   "hoehe_mm": 29.6,
+   "funde": []
+  },
+  {
+   "teil": "lehre_45_6",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1025,
+   "hoehe_mm": 29.6,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle5_a_lehren.pruefung.png",
+ "sha256": "a07173f172a26082410f7c55ef205fc143d9068b8582fe9272b0c9cb4f76b807"
+}

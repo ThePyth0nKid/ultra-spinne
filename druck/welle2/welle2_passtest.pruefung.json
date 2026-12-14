@@ -1,0 +1,282 @@
+{
+ "ziel": "welle2_passtest.gcode.3mf",
+ "ergebnis": "rot",
+ "teile": [
+  {
+   "teil": "bracket_A",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 910,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 24 mm² in 5.9 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 24 mm² in 5.9 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 16 mm² in 31.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_rahmen",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 79,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.8 mm frei, 62 mm² in 13.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 79 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_halter_links",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 560,
+   "hoehe_mm": 8.5,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "Brücke 11.6 mm frei, 146 mm² in 3.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 15.9 mm frei, 175 mm² in 3.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 1.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 37.8 mm frei, 82 mm² in 1.1 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 37.5 mm frei, 7 mm² in 5.1 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 26.1 mm frei, 4 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 25.4 mm frei, 5 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 15.0 mm frei, 292 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 36.2 mm frei, 7 mm² in 5.1 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_halter_rechts",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 560,
+   "hoehe_mm": 8.5,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "Brücke 36.2 mm frei, 7 mm² in 5.1 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 11.6 mm frei, 146 mm² in 3.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 15.9 mm frei, 175 mm² in 3.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 1.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 25.4 mm frei, 5 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 26.1 mm frei, 4 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 15.0 mm frei, 292 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 37.5 mm frei, 7 mm² in 5.1 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 37.8 mm frei, 82 mm² in 1.1 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "bracket_B",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 649,
+   "hoehe_mm": 6.0,
+   "funde": []
+  },
+  {
+   "teil": "steckleiste_L1",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 570,
+   "hoehe_mm": 10.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_clip_10",
+   "stufe": "rot",
+   "stand": "rot",
+   "auflage_mm2": 43,
+   "hoehe_mm": 16.2,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 116 mm² in 6.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 11 mm² in 12.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 38 mm² in 14.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steht kipplig: 43 mm² Auflage, 16.2 mm hoch – flach legen"
+    }
+   ]
+  },
+  {
+   "teil": "femur_clip_50",
+   "stufe": "rot",
+   "stand": "rot",
+   "auflage_mm2": 43,
+   "hoehe_mm": 16.2,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 116 mm² in 6.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 11 mm² in 12.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 38 mm² in 14.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steht kipplig: 43 mm² Auflage, 16.2 mm hoch – flach legen"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_clip_46",
+   "stufe": "rot",
+   "stand": "gelb",
+   "auflage_mm2": 63,
+   "hoehe_mm": 17.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 14.3 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 9.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 5.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 63 mm² Auflage, 17.0 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_clip_28",
+   "stufe": "rot",
+   "stand": "gelb",
+   "auflage_mm2": 62,
+   "hoehe_mm": 18.3,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 15.6 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 6.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 10.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.0 mm frei, 6 mm² in 6.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 62 mm² Auflage, 18.3 mm hoch – Brim nötig"
+    }
+   ]
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "rot",
+   "text": "Stützen sind AUS, aber bracket_A, fuss_A_halter_links, fuss_A_halter_rechts, femur_clip_10, femur_clip_50, tibia_clip_46, tibia_clip_28 haben Flächen in der Luft"
+  },
+  {
+   "stufe": "gelb",
+   "text": "Brücken 5–10 mm ohne Stützen (fuss_A_rahmen, femur_clip_10, femur_clip_50, tibia_clip_46, tibia_clip_28): Unterseite wird rau, Funktion prüfen"
+  },
+  {
+   "stufe": "rot",
+   "text": "„Leerfahrten über Wände vermeiden“ (reduce_crossing_wall) ist aus – PETG tropft auf fertige Teile"
+  },
+  {
+   "stufe": "gelb",
+   "text": "10 Teile auf einer Platte (höchstens 6): viele Inseln = viele Fäden"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim auto_brim 5.0 mm"
+  }
+ ],
+ "bild": "welle2_passtest.pruefung.png",
+ "sha256": "eabd7e3e86891e61baafbc5204222173ec3145d631a7159e1856acbcfffa172c"
+}

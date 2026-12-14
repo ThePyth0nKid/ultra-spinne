@@ -1,0 +1,1558 @@
+{
+ "titel": "Ultra-Spinne – Bauanleitung",
+ "stand": "2026-12-13",
+ "untertitel": "Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jeder Schritt wie bei Lego: das Bild zeigt den Stand danach, orange ist neu.",
+ "lizenz": "Hardware, CAD und Anleitung: CERN-OHL-W-2.0 (wie die Vorlage H-0996). Eigene Werkzeug-Skripte: MIT. Siehe LIZENZ.md.",
+ "status_legende": {
+  "jetzt": "jetzt möglich",
+  "gedruckt": "liegt bereit",
+  "druckt": "druckt gerade",
+  "bereit": "bereit zum Druck",
+  "wartet": "wartet auf ein Maß oder Teil",
+  "gekauft": "gekauft, liegt bereit",
+  "fehlt": "muss noch gekauft werden",
+  "geplant": "noch nicht konstruiert"
+ },
+ "teile": [
+  {
+   "id": "femur",
+   "name": "Femur (Servohalter für 2 Servos)",
+   "anzahl": 6,
+   "gedruckt": 6,
+   "status": "gedruckt",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/femur.stl",
+   "bild": "bilder/teile/femur.jpg",
+   "muttern": "8 × Ø 4,5 von oben (je Servo 4 Laschen)",
+   "hinweis": "gedruckt 25.11. (Nachtdruck)"
+  },
+  {
+   "id": "tibia",
+   "name": "Tibia (Unterschenkel)",
+   "anzahl": 6,
+   "gedruckt": 6,
+   "status": "gedruckt",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/tibia.stl",
+   "bild": "bilder/teile/tibia.jpg",
+   "muttern": "4 × Ø 4,5 von innen in die Querlöcher; 3 an der Spitze bleiben frei",
+   "hinweis": "gedruckt 25.11."
+  },
+  {
+   "id": "halter_a",
+   "name": "Halter A (L-Winkel, Lagerseite)",
+   "anzahl": 18,
+   "gedruckt": 0,
+   "status": "wartet",
+   "wartet_auf": "Lochbild-Lehre (Laschenabstand)",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/bracket_A.stl",
+   "bild": "bilder/teile/bracket_A.jpg",
+   "muttern": "6 × Ø 4,3 (4 von unten, 2 seitlich)",
+   "hinweis": "Welle-2-Passtest gescheitert (für MG996R 42 mm, QY3240MG 40,7 mm)"
+  },
+  {
+   "id": "halter_b",
+   "name": "Halter B (Platte, Hornseite)",
+   "anzahl": 18,
+   "gedruckt": 1,
+   "status": "wartet",
+   "wartet_auf": "Lochbild-Lehre",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/bracket_B.stl",
+   "bild": "bilder/teile/bracket_B.jpg",
+   "muttern": "keine (2 Senkungen)",
+   "hinweis": "1 brauchbar aus Welle 2"
+  },
+  {
+   "id": "grundplatte",
+   "name": "Grundplatte",
+   "anzahl": 1,
+   "gedruckt": 0,
+   "status": "wartet",
+   "wartet_auf": "Lochbild-Lehre",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/base.stl",
+   "bild": "bilder/teile/base.jpg",
+   "muttern": "32 × Ø 4,5 (28 von unten, 4 von oben)"
+  },
+  {
+   "id": "versteifung_unten",
+   "name": "Untere Versteifung",
+   "anzahl": 1,
+   "gedruckt": 1,
+   "status": "gedruckt",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/bottom_stiffeners.stl",
+   "bild": "bilder/teile/untere_versteifung.jpg",
+   "muttern": "keine (16 Durchgangslöcher, Senkungen)",
+   "hinweis": "gedruckt 13.12. (Welle 4a, kopfüber)"
+  },
+  {
+   "id": "versteifung_oben",
+   "name": "Obere Versteifung",
+   "anzahl": 1,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/obere_versteifung.stl",
+   "bild": "bilder/teile/obere_versteifung.jpg",
+   "muttern": "keine (4 Durchgangslöcher)",
+   "hinweis": "Vorlage-STL kopfüber + 4 Opferrippen gegen die 12-mm-Brücke (Welle 5c)"
+  },
+  {
+   "id": "akkuhalter",
+   "name": "Akkuhalter (Vorlage)",
+   "anzahl": 1,
+   "gedruckt": 0,
+   "status": "geplant",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/battery_mount.stl",
+   "bild": "",
+   "muttern": "keine",
+   "hinweis": "bei uns wandert der Akku in den Hinterleib – nur drucken, wenn wir beim Vorlage-Akku bleiben"
+  },
+  {
+   "id": "servo_deckel",
+   "name": "Servo-Deckel mit Lager",
+   "anzahl": 12,
+   "gedruckt": 0,
+   "status": "wartet",
+   "wartet_auf": "Lager F686ZZ und Deckelmaß des QY3240MG",
+   "quelle": "vorlage",
+   "stl": "teile/vorlage-h0996/stl/servo_mod.stl",
+   "bild": "bilder/teile/servo_mod.jpg",
+   "muttern": "keine"
+  },
+  {
+   "id": "lehre",
+   "name": "Lochbild-Lehre / Kalibrierrahmen",
+   "anzahl": 4,
+   "gedruckt": 0,
+   "status": "druckt",
+   "quelle": "eigen",
+   "stl": "teile/eigen/lehre_46_8.stl",
+   "bild": "bilder/teile/lehre.jpg",
+   "muttern": "keine (4 Löcher für M3-Schrauben von unten)",
+   "hinweis": "45,6 / 46,8 / 48,0 / 49,5 mm (Welle 5a)"
+  },
+  {
+   "id": "winkelscheibe",
+   "name": "Winkelscheibe −135…+135°",
+   "anzahl": 2,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/winkelscheibe.stl",
+   "bild": "bilder/teile/winkelscheibe.jpg"
+  },
+  {
+   "id": "scheibenhalter",
+   "name": "Scheibenhalter",
+   "anzahl": 2,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/scheibenhalter.stl",
+   "bild": "bilder/teile/scheibenhalter.jpg"
+  },
+  {
+   "id": "zeiger",
+   "name": "Zeiger",
+   "anzahl": 2,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/zeiger.stl",
+   "bild": "bilder/teile/zeiger.jpg"
+  },
+  {
+   "id": "fuss_rahmen",
+   "name": "Fuß A Kralle – Rahmen",
+   "anzahl": 6,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/fuss_A_rahmen.stl",
+   "bild": "bilder/teile/fuss_a_rahmen.jpg",
+   "hinweis": "Probe Welle 3 wartet auf Freigabe"
+  },
+  {
+   "id": "fuss_schalen",
+   "name": "Fuß A Kralle – Halbschalen links/rechts",
+   "anzahl": 12,
+   "gedruckt": 0,
+   "status": "bereit",
+   "quelle": "eigen",
+   "stl": "teile/eigen/fuss_A_halter_links.stl",
+   "bild": "bilder/teile/fuss_a_halter.jpg"
+  },
+  {
+   "id": "huelsen",
+   "name": "Hülsen Ø 6,4 (Deck-Auflage)",
+   "anzahl": 4,
+   "gedruckt": 4,
+   "status": "gedruckt",
+   "quelle": "eigen",
+   "stl": "teile/eigen/huelsen.stl",
+   "bild": "bilder/teile/huelsen.jpg",
+   "hinweis": "gedruckt 25.11. (Rumpf d1)"
+  },
+  {
+   "id": "deck_v2",
+   "name": "Deck V2 (Jetson 86 × 58)",
+   "anzahl": 1,
+   "gedruckt": 0,
+   "status": "wartet",
+   "wartet_auf": "Kollisionsprüfung Hülsen × Hüftservo-Ecken",
+   "quelle": "eigen",
+   "stl": "",
+   "bild": "bilder/teile/deck_v1.jpg",
+   "hinweis": "Deck V1 (25.11.) hat das alte Lochbild 83 × 56,7"
+  },
+  {
+   "id": "jetson_lehre",
+   "name": "Jetson-Lehre",
+   "anzahl": 1,
+   "gedruckt": 1,
+   "status": "gedruckt",
+   "quelle": "eigen",
+   "stl": "teile/eigen/jetson_lehre.stl",
+   "bild": "bilder/teile/jetson_lehre.jpg",
+   "hinweis": "Lochbild 86 × 58 passt (28.11.)"
+  },
+  {
+   "id": "kinn",
+   "name": "Kinn mit GoPro-Fingern",
+   "anzahl": 1,
+   "gedruckt": 1,
+   "status": "gedruckt",
+   "quelle": "eigen",
+   "stl": "teile/eigen/kinn.stl",
+   "bild": "bilder/teile/kinn.jpg",
+   "hinweis": "wird durch den Schwenk-Neige-Kopf ersetzt"
+  },
+  {
+   "id": "servo",
+   "name": "Servo GXservo QY3240MG (40 kg)",
+   "anzahl": 18,
+   "gedruckt": 18,
+   "status": "gekauft",
+   "quelle": "kauf",
+   "bild": "",
+   "hinweis": "im Modell als MG996R-Platzhalter"
+  },
+  {
+   "id": "servo2040",
+   "name": "Pimoroni Servo2040",
+   "anzahl": 1,
+   "gedruckt": 1,
+   "status": "gekauft",
+   "quelle": "kauf",
+   "bild": ""
+  },
+  {
+   "id": "jetson",
+   "name": "Jetson Orin Nano Super",
+   "anzahl": 1,
+   "gedruckt": 1,
+   "status": "gekauft",
+   "quelle": "kauf",
+   "bild": ""
+  },
+  {
+   "id": "taster",
+   "name": "Mikroschalter Omron D2F-L",
+   "anzahl": 6,
+   "gedruckt": 6,
+   "status": "gekauft",
+   "quelle": "kauf",
+   "bild": ""
+  }
+ ],
+ "kleinteile": [
+  {
+   "id": "m3x6",
+   "name": "Zylinderschraube M3×6 (DIN 912)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x8",
+   "name": "Zylinderschraube M3×8 (DIN 912)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x10",
+   "name": "Zylinderschraube M3×10 (DIN 912)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x12",
+   "name": "Zylinderschraube M3×12 (DIN 912)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x8s",
+   "name": "Senkschraube M3×8 (DIN 7991)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x10s",
+   "name": "Senkschraube M3×10 (DIN 7991)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x16s",
+   "name": "Senkschraube M3×16 (DIN 7991)",
+   "status": "fehlt",
+   "hinweis": "nur für den Vorlage-Akkuhalter"
+  },
+  {
+   "id": "m3x12s",
+   "name": "Senkschraube M3×12 (DIN 7991)",
+   "status": "gekauft"
+  },
+  {
+   "id": "m3x25",
+   "name": "Zylinderschraube M3×25 (Deck)",
+   "status": "fehlt"
+  },
+  {
+   "id": "em45",
+   "name": "Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3)",
+   "status": "gekauft",
+   "hinweis": "300er-Set"
+  },
+  {
+   "id": "ruthex",
+   "name": "Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0)",
+   "status": "gekauft",
+   "hinweis": "für unsere eigenen Teile"
+  },
+  {
+   "id": "f686zz",
+   "name": "Kugellager F686ZZ",
+   "status": "fehlt",
+   "hinweis": "12 (Vorlage-Hinweis) bis 18 (Vorlage-Stückliste)"
+  },
+  {
+   "id": "horn",
+   "name": "Servohorn 25T aus dem Hebelset",
+   "status": "gekauft",
+   "hinweis": "Werkstatt-Teil 47; Hornschrauben am Bau klären"
+  },
+  {
+   "id": "stange2",
+   "name": "Stahlstange 2 mm (Fuß)",
+   "status": "gekauft"
+  },
+  {
+   "id": "kapton",
+   "name": "Kaptonband",
+   "status": "fehlt"
+  }
+ ],
+ "werkzeug": [
+  {
+   "id": "loet",
+   "name": "Lötstation YIHUA mit Einschmelzspitze"
+  },
+  {
+   "id": "inbus",
+   "name": "Innensechskant 2,5 mm (M3)"
+  },
+  {
+   "id": "kreuz",
+   "name": "Kreuzschlitz PH1 (Servodeckel, Horn)"
+  },
+  {
+   "id": "seitenschneider",
+   "name": "Seitenschneider"
+  },
+  {
+   "id": "messschieber",
+   "name": "Messschieber"
+  },
+  {
+   "id": "tester",
+   "name": "Servotester ReadyToSky"
+  },
+  {
+   "id": "netzteil",
+   "name": "Labornetzteil Kiprim DC310S (6,0 V, Strombegrenzung)"
+  },
+  {
+   "id": "multimeter",
+   "name": "Multimeter Kaiweets KM601"
+  }
+ ],
+ "abschnitte": [
+  {
+   "id": "A",
+   "titel": "Vorbereitung",
+   "kurz": "Drucken, Muttern setzen, Servos kalibrieren",
+   "schritte": [
+    {
+     "id": "A1",
+     "titel": "Teile drucken",
+     "mal": 1,
+     "status": "druckt",
+     "teile": [
+      [
+       "lehre",
+       4
+      ],
+      [
+       "winkelscheibe",
+       2
+      ],
+      [
+       "scheibenhalter",
+       2
+      ],
+      [
+       "zeiger",
+       2
+      ],
+      [
+       "versteifung_oben",
+       1
+      ],
+      [
+       "grundplatte",
+       1
+      ],
+      [
+       "halter_a",
+       18
+      ],
+      [
+       "halter_b",
+       17
+      ]
+     ],
+     "werkzeug": [
+      "seitenschneider"
+     ],
+     "tun": [
+      "Jede Platte erst durch die Druck-Prüfung (werkzeug/drucker/druck_pruefen.py), nur grün oder gelb starten.",
+      "Material vor jedem Druck bestätigen (PETG schwarz, AMS-Fach 1) – nie der AMS-Anzeige trauen.",
+      "Welle 5a Lehren → 5b Kalibrier-Set → 5c obere Versteifung; Grundplatte und Halter erst nach dem Lehren-Ergebnis.",
+      "Bei der oberen Versteifung die 4 Opferrippen mit dem Seitenschneider herausknipsen."
+     ],
+     "warum": "Welle 2 ist an frei schwebenden Flächen und falschem Material gescheitert. Die Prüfung findet genau das, bevor ein Gramm Filament fließt.",
+     "fallen": [
+      "Stützen machen ein rot geprüftes Teil nicht grün – die Form muss geändert werden.",
+      "Höchstens 6 Teile je Platte, sonst Fäden."
+     ],
+     "pruefen": [
+      "Jedes Teil steht ohne Spaghetti, Löcher offen, Maße an einer Stelle mit dem Messschieber."
+     ],
+     "bild": "bilder/teile/lehre.jpg"
+    },
+    {
+     "id": "A2",
+     "titel": "Muttern in den Femur",
+     "mal": 6,
+     "status": "jetzt",
+     "teile": [
+      [
+       "femur",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "em45",
+       8
+      ]
+     ],
+     "werkzeug": [
+      "loet"
+     ],
+     "tun": [
+      "Femur mit der Oberseite (die großen Fenster offen) nach oben hinlegen.",
+      "Je Servofenster 4 Muttern: Mutter auf die Spitze, senkrecht auf das Loch setzen.",
+      "Ohne Druck einsinken lassen, bis sie bündig sitzt (PETG üblich um 230–245 °C), sofort gerade abziehen."
+     ],
+     "warum": "Die 8 Muttern halten die Laschen der beiden Servos (je 4). In PETG geschnittenes Gewinde hält das nicht dauerhaft.",
+     "fallen": [
+      "Nicht drücken: Die Mutter wandert sonst schief und schiebt Kunststoff in das Gewinde.",
+      "Löcher sind Ø 4,5 – die ruthex (Ø 4,0) wären zu klein, die 5-mm-Muttern aus dem Set nehmen."
+     ],
+     "pruefen": [
+      "Alle 8 bündig, Gewinde frei (eine M3 von Hand eindrehen)."
+     ],
+     "bild": "bilder/teile/femur.jpg"
+    },
+    {
+     "id": "A3",
+     "titel": "Muttern in die Tibia",
+     "mal": 6,
+     "status": "jetzt",
+     "teile": [
+      [
+       "tibia",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "em45",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "loet"
+     ],
+     "tun": [
+      "Die 4 Querlöcher am oberen Ende: Muttern von INNEN einsetzen (die Wand außen hat nur Ø 3,2).",
+      "Die 3 Löcher an der Spitze bleiben frei – unser Fuß A hält über die Stahlstange."
+     ],
+     "warum": "Die Schrauben kommen später von außen durch die dünne Wand von Halter A in diese Muttern.",
+     "fallen": [
+      "Von außen eingesetzt würde die Mutter die 2,5-mm-Wand aufschmelzen."
+     ],
+     "pruefen": [
+      "Mutter sitzt bündig an der Innenfläche, das 3,2-mm-Loch außen ist frei."
+     ],
+     "bild": "bilder/teile/tibia.jpg"
+    },
+    {
+     "id": "A4",
+     "titel": "Muttern in Halter A",
+     "mal": 18,
+     "status": "wartet",
+     "wartet_auf": "Halter A gedruckt",
+     "teile": [
+      [
+       "halter_a",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "em45",
+       6
+      ]
+     ],
+     "werkzeug": [
+      "loet"
+     ],
+     "tun": [
+      "4 Muttern von unten in die Löcher Ø 4,3 der Fußfläche.",
+      "2 Muttern seitlich in den kurzen Schenkel (dort hält Halter B)."
+     ],
+     "warum": "Halter A verbindet das Joch mit dem nächsten Teil (Tibia oder anderer Halter A).",
+     "fallen": [
+      "Vorlage: wo 4 Löcher sind, reichen 2 – trotzdem alle setzen, dann passt jede Lage."
+     ],
+     "pruefen": [
+      "Alle 6 bündig."
+     ],
+     "bild": "bilder/teile/bracket_A.jpg"
+    },
+    {
+     "id": "A5",
+     "titel": "Muttern in die Grundplatte",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "Grundplatte gedruckt",
+     "teile": [
+      [
+       "grundplatte",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "em45",
+       32
+      ]
+     ],
+     "werkzeug": [
+      "loet"
+     ],
+     "tun": [
+      "Platte umdrehen: 28 Muttern von UNTEN (Servolaschen und Versteifung).",
+      "Platte wenden: 4 Muttern von oben."
+     ],
+     "warum": "Die Hüftservos hängen von unten in der Platte, ihre Laschen und die untere Versteifung schrauben von unten hinein.",
+     "pruefen": [
+      "32 Muttern, alle bündig; keine Mutter steht über (sonst liegt der Servo schief)."
+     ],
+     "bild": "bilder/teile/base.jpg"
+    },
+    {
+     "id": "A6",
+     "titel": "Servos kalibrieren und beschriften",
+     "mal": 18,
+     "status": "wartet",
+     "wartet_auf": "Lehre + Kalibrier-Set gedruckt",
+     "teile": [
+      [
+       "lehre",
+       1
+      ],
+      [
+       "winkelscheibe",
+       1
+      ],
+      [
+       "scheibenhalter",
+       1
+      ],
+      [
+       "zeiger",
+       1
+      ],
+      [
+       "servo",
+       1
+      ]
+     ],
+     "werkzeug": [
+      "tester",
+      "netzteil"
+     ],
+     "tun": [
+      "Servo in die passende Lehre stellen, Abtrieb oben, 4 M3 von unten in die U-Schlitze.",
+      "Scheibenhalter über die Gehäusebreite, Winkelscheibe darauf (Loch über dem Sockel Ø 15,9).",
+      "Zeiger umgedreht auf den Zahnkranz, M3 in die Welle.",
+      "Netzteil 6,0 V, Strom auf 1,0 A begrenzen; mit dem Servotester den Puls für −90° und +90° suchen, notieren.",
+      "Servo beschriften (Bein, Gelenk) und die Werte in die Liste."
+     ],
+     "warum": "Baugleiche Servos reagieren verschieden auf denselben Puls. calibrate.py der Vorlage speichert je Servo die Pulse für −90/0/+90° – die Mitte ist der Mittelwert, ein schief aufgesetzter Zeiger stört also nicht.",
+     "fallen": [
+      "Tester liefert nur 800–2200 µs – reicht das nicht für ±90°, später über die Servo2040 (calibrate.py) nachkalibrieren."
+     ],
+     "pruefen": [
+      "18 Wertepaare, jeder Servo beschriftet."
+     ],
+     "bild": "bilder/teile/winkelscheibe.jpg"
+    },
+    {
+     "id": "A7",
+     "titel": "Servo-Deckel mit Lager",
+     "mal": 12,
+     "status": "wartet",
+     "wartet_auf": "Lager F686ZZ",
+     "teile": [
+      [
+       "servo_deckel",
+       1
+      ],
+      [
+       "servo",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "f686zz",
+       1
+      ],
+      [
+       "kapton",
+       1
+      ]
+     ],
+     "werkzeug": [
+      "kreuz"
+     ],
+     "tun": [
+      "Die 4 Schrauben der unteren Gehäuseschale lösen, Schale abnehmen.",
+      "Lager in den gedruckten Deckel drücken, etwas Kapton zwischen Lager und Platine.",
+      "Deckel mit denselben 4 Schrauben aufsetzen."
+     ],
+     "warum": "Das Lager trägt die Lagerseite des Jochs (Halter A). So hängt nicht die ganze Last an der Abtriebswelle. Umkehrbar.",
+     "fallen": [
+      "Deckel ist für den MG996R gezeichnet – vor dem Druck am QY3240MG prüfen (Schraubenabstand 14,22 gemessen)."
+     ],
+     "pruefen": [
+      "Servo läuft am Tester leicht und ohne Knacken."
+     ],
+     "bild": "bilder/teile/servo_mod.jpg"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "titel": "Ein Bein bauen",
+   "kurz": "6-mal: zwei Servos im Femur, drei Joche, Tibia, Fuß",
+   "schritte": [
+    {
+     "id": "B1",
+     "titel": "Femur- und Tibia-Servo vorbereiten",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "A6, A7",
+     "teile": [
+      [
+       "servo",
+       2
+      ]
+     ],
+     "kleinteile": [
+      [
+       "horn",
+       2
+      ]
+     ],
+     "werkzeug": [
+      "tester"
+     ],
+     "tun": [
+      "Beide Servos am Tester auf 1500 µs (Mitte) fahren.",
+      "Horn in Mittelstellung auf den Zahnkranz setzen, Hornschraube fest."
+     ],
+     "warum": "Wer in der Mitte montiert, hat nach beiden Seiten gleich viel Weg.",
+     "pruefen": [
+      "Horn steht in der Mitte gerade."
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_femur_motor__*",
+       "leg_1_tibia_motor__*"
+      ],
+      "neu": [
+       "leg_1_femur_motor__*",
+       "leg_1_tibia_motor__*"
+      ],
+      "kamera": [
+       35,
+       28,
+       1.9
+      ]
+     }
+    },
+    {
+     "id": "B2",
+     "titel": "Beide Servos in den Femur",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "B1",
+     "teile": [
+      [
+       "femur",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x12",
+       8
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Servos Rücken an Rücken in die beiden Fenster des Femur, Abtriebe zeigen nach außen.",
+      "Je Servo 4 Laschenschrauben M3×12 von oben durch die Lasche in die Muttern."
+     ],
+     "warum": "Der Femur ist der Oberschenkel und trägt zwei Gelenke: hinten hebt er das Bein, vorn knickt er das Knie.",
+     "fallen": [
+      "Kabel nach innen führen, bevor die Laschen fest sind."
+     ],
+     "pruefen": [
+      "Beide Servos fest, kein Spiel; 8 Schrauben."
+     ],
+     "schrauben": [
+      "leg_1_femur__femur"
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_femur__femur"
+      ],
+      "neu": [
+       "leg_1_femur__femur"
+      ],
+      "fokus": [
+       "leg_1_femur*",
+       "leg_1_tibia_motor*"
+      ],
+      "kamera": [
+       40,
+       30,
+       1.7
+      ]
+     }
+    },
+    {
+     "id": "B3",
+     "titel": "Tibia-Joch an den Tibia-Servo",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "Halter A/B",
+     "teile": [
+      [
+       "halter_a",
+       1
+      ],
+      [
+       "halter_b",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x8s",
+       2
+      ]
+     ],
+     "werkzeug": [
+      "inbus",
+      "kreuz"
+     ],
+     "tun": [
+      "Halter B auf das Horn des Tibia-Servos.",
+      "Halter A auf die Lagerseite (Loch Ø 5,6 auf das Lager).",
+      "Halter B mit 2 Senkschrauben M3×8 an Halter A."
+     ],
+     "warum": "Das Joch umgreift den Servo von beiden Seiten: das Horn treibt, das Lager stützt.",
+     "fallen": [
+      "Hornschrauben hängen vom Hebelset ab."
+     ],
+     "pruefen": [
+      "Joch dreht sich mit dem Servo, ohne zu klemmen."
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_tibia_bracket_*"
+      ],
+      "neu": [
+       "leg_1_tibia_bracket_*"
+      ],
+      "fokus": [
+       "leg_1_tibia_bracket_*",
+       "leg_1_tibia_motor*",
+       "leg_1_femur__femur"
+      ],
+      "kamera": [
+       55,
+       25,
+       1.6
+      ]
+     },
+     "schrauben": [
+      "leg_1_tibia_bracket_A__bracket_A>leg_1_tibia_bracket_B__bracket_B"
+     ]
+    },
+    {
+     "id": "B4",
+     "titel": "Tibia an das Tibia-Joch",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "B3",
+     "teile": [
+      [
+       "tibia",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x12",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Tibia an Halter A legen, die 4 Querlöcher fluchten.",
+      "4 × M3×12 durch die Löcher, bis der Kopf anliegt. Muttern sitzen in Tibia und Halter A – von der Seite schrauben, an die du mit dem Schlüssel kommst."
+     ],
+     "warum": "Die Tibia ist der lange Unterschenkel; sie dreht am Knie-Servo.",
+     "pruefen": [
+      "Tibia fest, Knie dreht frei."
+     ],
+     "schrauben": [
+      "leg_1_tibia_bracket_A__bracket_A>leg_1_tibia__tibia"
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_tibia__tibia"
+      ],
+      "neu": [
+       "leg_1_tibia__tibia"
+      ],
+      "fokus": [
+       "leg_1_femur*",
+       "leg_1_tibia*"
+      ],
+      "kamera": [
+       55,
+       22,
+       1.5
+      ]
+     }
+    },
+    {
+     "id": "B5",
+     "titel": "Femur-Joch an den Femur-Servo",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "Halter A/B",
+     "teile": [
+      [
+       "halter_a",
+       1
+      ],
+      [
+       "halter_b",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x8s",
+       2
+      ]
+     ],
+     "werkzeug": [
+      "inbus",
+      "kreuz"
+     ],
+     "tun": [
+      "Wie B3 am Femur-Servo: Halter B aufs Horn, Halter A aufs Lager, 2 × M3×8 Senkkopf."
+     ],
+     "warum": "Dieses Joch ist das Hüftgelenk-Gegenstück: Es hebt und senkt das ganze Bein.",
+     "fallen": [],
+     "pruefen": [
+      "Joch dreht frei."
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_femur_bracket_*"
+      ],
+      "neu": [
+       "leg_1_femur_bracket_*"
+      ],
+      "fokus": [
+       "leg_1_femur*",
+       "leg_1_tibia*"
+      ],
+      "kamera": [
+       35,
+       28,
+       1.5
+      ]
+     },
+     "schrauben": [
+      "leg_1_femur_bracket_A__bracket_A>leg_1_femur_bracket_B__bracket_B"
+     ]
+    },
+    {
+     "id": "B6",
+     "titel": "Coxa-Halter an das Femur-Joch",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "Halter A/B",
+     "teile": [
+      [
+       "halter_a",
+       1
+      ],
+      [
+       "halter_b",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x12",
+       4
+      ],
+      [
+       "m3x8s",
+       2
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Coxa-Halter A Rücken an Rücken an den Halter A des Femur-Jochs.",
+      "4 × M3×12 durch den einen in die Muttern des anderen.",
+      "Coxa-Halter B an Coxa-Halter A (2 × M3×8 Senkkopf) – die Gabel nimmt später den Hüftservo auf."
+     ],
+     "warum": "Die Coxa-Gabel verbindet das Bein mit dem Hüftservo auf der Grundplatte.",
+     "fallen": [
+      "Beide Halter A haben Muttern – geschraubt wird nur von einer Seite (Vorlage: 2 von 4 reichen)."
+     ],
+     "pruefen": [
+      "Gabel steht im rechten Winkel zum Femur."
+     ],
+     "schrauben": [
+      "leg_1_coxa_bracket_A__bracket_A>leg_1_coxa_bracket_B__bracket_B",
+      "leg_1_coxa_bracket_A__bracket_A>leg_1_femur_bracket_A__bracket_A"
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_coxa_bracket_*"
+      ],
+      "neu": [
+       "leg_1_coxa_bracket_*"
+      ],
+      "fokus": [
+       "leg_1_coxa_bracket_*",
+       "leg_1_femur*"
+      ],
+      "kamera": [
+       35,
+       28,
+       1.6
+      ]
+     }
+    },
+    {
+     "id": "B7",
+     "titel": "Fuß A an die Tibia-Spitze",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "Fuß-Probe Welle 3",
+     "teile": [
+      [
+       "fuss_rahmen",
+       1
+      ],
+      [
+       "fuss_schalen",
+       2
+      ],
+      [
+       "taster",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "stange2",
+       1
+      ]
+     ],
+     "werkzeug": [
+      "loet"
+     ],
+     "tun": [
+      "Mikroschalter anlöten, Adern in den verdeckten Kanal der Halbschale.",
+      "Halbschalen um die Tibia-Spitze, Schalter mit den 2 Filament-Stiften sichern.",
+      "Rahmen auf die Stahlstange, Stange durchs Querloch."
+     ],
+     "warum": "Der Schalter meldet, wann der Fuß den Boden berührt – so weiß die Spinne, ob sie wirklich steht.",
+     "pruefen": [
+      "Fuß drücken: Schalter klickt, Multimeter zeigt Durchgang."
+     ],
+     "render": {
+      "zeigen": [
+       "leg_1_tibia__fuss_*"
+      ],
+      "neu": [
+       "leg_1_tibia__fuss_*"
+      ],
+      "fokus": [
+       "leg_1_tibia*"
+      ],
+      "kamera": [
+       55,
+       18,
+       1.4
+      ]
+     }
+    },
+    {
+     "id": "B8",
+     "titel": "Bein prüfen",
+     "mal": 6,
+     "status": "wartet",
+     "wartet_auf": "B1–B7",
+     "teile": [],
+     "werkzeug": [
+      "tester",
+      "netzteil"
+     ],
+     "tun": [
+      "Von Hand durch beide Gelenke bewegen: nichts klemmt, kein Kabel wird gequetscht.",
+      "Am Tester (6,0 V, 1 A) jeden Servo kurz einzeln fahren."
+     ],
+     "warum": "Fehler am einzelnen Bein sind schnell behoben – an der fertigen Spinne nicht mehr.",
+     "pruefen": [
+      "Beide Gelenke laufen frei, Fußschalter schaltet."
+     ],
+     "render": {
+      "zeigen": [],
+      "neu": [],
+      "fokus": [
+       "leg_1_*"
+      ],
+      "kamera": [
+       30,
+       30,
+       1.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "titel": "Körper",
+   "kurz": "Hüftservos, Beine, Versteifungen",
+   "schritte": [
+    {
+     "id": "C1",
+     "titel": "Hüftservos von unten in die Grundplatte",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "A5, A6",
+     "teile": [
+      [
+       "grundplatte",
+       1
+      ],
+      [
+       "servo",
+       6
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x8",
+       8
+      ],
+      [
+       "m3x10",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Servos von unten in die sechs Fenster, Horn zeigt nach unten.",
+      "Die Laschen, die NICHT unter der Versteifung liegen, festschrauben: 12 Schrauben (8 × M3×8, 4 × M3×10 – die Lochtiefe ist verschieden, die Liste unten zeigt welche wo).",
+      "Die übrigen 12 Laschenlöcher bleiben frei – dort schraubt in C3 die untere Versteifung durch."
+     ],
+     "warum": "Die Hüftservos drehen die Beine nach vorn und hinten.",
+     "fallen": [
+      "Kabel aller sechs Servos nach innen zur Mitte führen."
+     ],
+     "pruefen": [
+      "6 Servos fest, alle Hörner unten."
+     ],
+     "schrauben": [
+      "base__base>"
+     ],
+     "render": {
+      "zeigen": [
+       "base__base",
+       "leg_*_coxa_motor__*"
+      ],
+      "neu": [
+       "base__base",
+       "leg_*_coxa_motor__*"
+      ],
+      "verstecken": [
+       "leg_1_*"
+      ],
+      "kamera": [
+       30,
+       40,
+       1.4
+      ]
+     }
+    },
+    {
+     "id": "C2",
+     "titel": "Beine an die Hüftservos",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "B8, C1",
+     "teile": [
+      [
+       "halter_b",
+       6
+      ]
+     ],
+     "kleinteile": [
+      [
+       "horn",
+       6
+      ]
+     ],
+     "werkzeug": [
+      "tester",
+      "inbus",
+      "kreuz"
+     ],
+     "tun": [
+      "Hüftservos auf 1500 µs, Hörner in Mittelstellung.",
+      "Jedes Bein mit seiner Coxa-Gabel um den Hüftservo: Halter B von unten aufs Horn, Halter A aufs Lager oben.",
+      "Bein-Nummern 1–6 = Firmware-Reihenfolge (1 = vorne rechts)."
+     ],
+     "warum": "Erst jetzt kann die Spinne die Beine schwenken. Mitte zu Mitte montiert, stößt kein Bein früher an.",
+     "pruefen": [
+      "Alle 6 Beine stehen gerade nach außen."
+     ],
+     "render": {
+      "zeigen": [
+       "leg_*"
+      ],
+      "neu": [
+       "leg_2_*",
+       "leg_3_*",
+       "leg_4_*",
+       "leg_5_*",
+       "leg_6_*"
+      ],
+      "fokus": [
+       "leg_*",
+       "base__base"
+      ],
+      "kamera": [
+       30,
+       30,
+       1.25
+      ]
+     }
+    },
+    {
+     "id": "C3",
+     "titel": "Untere Versteifung von unten",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "C2",
+     "teile": [
+      [
+       "versteifung_unten",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x12s",
+       12
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Versteifung von unten anlegen, Senkungen zeigen nach außen (unten).",
+      "12 Senkschrauben M3×12 durch Versteifung UND Servolasche in die Muttern der Grundplatte."
+     ],
+     "warum": "Ohne Versteifungen biegt sich die Grundplatte unter dem Gewicht der Spinne. Die Vorlage nennt sie ausdrücklich nicht optional.",
+     "fallen": [
+      "Muss die Servos berühren – sonst hält sie nichts.",
+      "An 2 Stellen hat M3×12 nur 3,3 mm Gewinde (Klemmlänge 8,7); hält es nicht, dort M3×14 nehmen."
+     ],
+     "pruefen": [
+      "Versteifung liegt flächig an den Servos an, Platte biegt sich nicht."
+     ],
+     "schrauben": [
+      "base__base>bottom_stiffeners__*!battery_mount__*"
+     ],
+     "render": {
+      "zeigen": [
+       "bottom_stiffeners__*"
+      ],
+      "neu": [
+       "bottom_stiffeners__*"
+      ],
+      "fokus": [
+       "base__base",
+       "leg_*_coxa_motor__*"
+      ],
+      "kamera": [
+       30,
+       -35,
+       1.5
+      ]
+     }
+    },
+    {
+     "id": "C4",
+     "titel": "Obere Versteifung von oben",
+     "mal": 1,
+     "status": "wartet",
+     "wartet_auf": "C3",
+     "teile": [
+      [
+       "versteifung_oben",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x10",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Versteifung von oben auf die Servos.",
+      "4 × M3×10 durch die Versteifung in die 4 oberen Muttern der Grundplatte.",
+      "Beim Deck (D1) kommen diese 4 Schrauben wieder heraus und werden durch lange M3×25 ersetzt."
+     ],
+     "warum": "Sie klemmt die Servos von oben – zusammen mit der unteren wird der Körper steif.",
+     "fallen": [
+      "Lage der 4 Löcher gegen Deck/Hülsen noch nicht nachgemessen (stand.md)."
+     ],
+     "pruefen": [
+      "Liegt auf den Servos auf."
+     ],
+     "render": {
+      "zeigen": [
+       "top_stiffeners__*"
+      ],
+      "neu": [
+       "top_stiffeners__*"
+      ],
+      "fokus": [
+       "base__base",
+       "leg_*_coxa_motor__*"
+      ],
+      "kamera": [
+       30,
+       35,
+       1.5
+      ]
+     },
+     "schrauben": [
+      "base__base>top_stiffeners__*"
+     ]
+    },
+    {
+     "id": "C5",
+     "titel": "Akkuhalter (nur mit Vorlage-Akku)",
+     "mal": 1,
+     "status": "geplant",
+     "wartet_auf": "Entscheidung Akku: Vorlage-Halter oder Hinterleib",
+     "teile": [
+      [
+       "akkuhalter",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x16s",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Akkuhalter von unten unter die untere Versteifung.",
+      "4 × M3×16 Senkkopf durch Akkuhalter UND Versteifung in die Muttern der Grundplatte."
+     ],
+     "warum": "In der Vorlage trägt dieser Halter den Akku unter dem Körper. Bei uns soll der Akku in den Hinterleib – dann entfällt der Schritt.",
+     "fallen": [
+      "Die 4 Löcher gehen durch zwei Teile: kurze M3×6 würden nur den Halter fassen (berechnet: Klemmlänge 12,1 mm)."
+     ],
+     "pruefen": [
+      "Halter sitzt fest, Versteifung liegt weiter an den Servos an."
+     ],
+     "schrauben": [
+      "base__base>battery_mount__*"
+     ],
+     "render": {
+      "zeigen": [
+       "battery_mount__*"
+      ],
+      "neu": [
+       "battery_mount__*"
+      ],
+      "fokus": [
+       "base__base",
+       "battery_mount__*",
+       "bottom_stiffeners__*"
+      ],
+      "kamera": [
+       30,
+       -35,
+       1.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "titel": "Elektronik",
+   "kurz": "Deck, Jetson, Servo2040, Strom",
+   "schritte": [
+    {
+     "id": "D1",
+     "titel": "Hülsen, Deck, Jetson, Servo2040",
+     "mal": 1,
+     "status": "geplant",
+     "wartet_auf": "Deck V2",
+     "teile": [
+      [
+       "huelsen",
+       4
+      ],
+      [
+       "deck_v2",
+       1
+      ],
+      [
+       "jetson",
+       1
+      ],
+      [
+       "servo2040",
+       1
+      ]
+     ],
+     "kleinteile": [
+      [
+       "m3x25",
+       4
+      ]
+     ],
+     "werkzeug": [
+      "inbus"
+     ],
+     "tun": [
+      "Hülsen auf die 4 Löcher der oberen Versteifung, Deck auflegen, verschrauben.",
+      "Jetson auf die 8-mm-Bolzen (Lochbild 86 × 58), Servo2040 unter das Deck."
+     ],
+     "warum": "Das Deck trägt das Gehirn der Spinne.",
+     "fallen": [
+      "Hülsen dürfen die Ecken der Hüftservos nicht treffen – erst nach der Kollisionsprüfung drucken."
+     ],
+     "pruefen": [
+      "Jetson sitzt auf allen 4 Bolzen."
+     ],
+     "render": {
+      "zeigen": [
+       "rumpf__huelsen",
+       "rumpf__deck",
+       "rumpf__jetson",
+       "rumpf__servo2040"
+      ],
+      "neu": [
+       "rumpf__huelsen",
+       "rumpf__deck",
+       "rumpf__jetson",
+       "rumpf__servo2040"
+      ],
+      "fokus": [
+       "base__base",
+       "rumpf__deck",
+       "rumpf__jetson"
+      ],
+      "kamera": [
+       30,
+       35,
+       1.6
+      ]
+     }
+    },
+    {
+     "id": "D2",
+     "titel": "Strom und erster Test",
+     "mal": 1,
+     "status": "geplant",
+     "wartet_auf": "Stromplan (docs/kabelplan.md)",
+     "teile": [],
+     "werkzeug": [
+      "netzteil",
+      "multimeter"
+     ],
+     "tun": [
+      "Servostrom über die Klemme der Servo2040 (Leiterbahn für > 5 V trennen, siehe kabelplan.md).",
+      "Erster Strom NUR am Labornetzteil, Strombegrenzung niedrig, dann steigern."
+     ],
+     "warum": "Am Labornetzteil sieht man jeden Fehler als Strom, bevor etwas warm wird.",
+     "pruefen": [
+      "Ruhestrom plausibel, kein Servo zuckt unkontrolliert."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "titel": "Hülle und Kopf",
+   "kurz": "Vorderkörper, Hinterleib, Schwenk-Neige-Kopf, Riss-Licht",
+   "schritte": [
+    {
+     "id": "E1",
+     "titel": "Rumpf und Kopf",
+     "mal": 1,
+     "status": "geplant",
+     "wartet_auf": "Konstruktion (Plan Teil B/C)",
+     "teile": [],
+     "tun": [
+      "Kopf mit 2 × MG90S auf den Drehteller vorn.",
+      "Vorderkörper und Hinterleib mit Magneten aufsetzen, Riss-Licht anschließen."
+     ],
+     "warum": "Die Hülle schützt die Elektronik; der Kopf lässt die Kamera sich umsehen.",
+     "render": {
+      "zeigen": [
+       "rumpf__*",
+       "battery__*"
+      ],
+      "neu": [
+       "rumpf__vorderkoerper",
+       "rumpf__hinterleib",
+       "rumpf__bauchplatte",
+       "rumpf__kopfhaube",
+       "rumpf__kinn",
+       "rumpf__osmo",
+       "rumpf__linse",
+       "rumpf__augen",
+       "rumpf__riss_*",
+       "battery__*"
+      ],
+      "fokus": [
+       "leg_*",
+       "rumpf__*"
+      ],
+      "kamera": [
+       35,
+       25,
+       1.2
+      ]
+     },
+     "schrauben": [
+      "rumpf__*"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "titel": "Inbetriebnahme",
+   "kurz": "Kalibrierwerte, Aufstehen, erster Schritt",
+   "schritte": [
+    {
+     "id": "F1",
+     "titel": "Kalibrierwerte eintragen und aufstehen",
+     "mal": 1,
+     "status": "geplant",
+     "teile": [],
+     "tun": [
+      "Die Pulse aus A6 in config.yml (hardware.pulses) übernehmen.",
+      "Spinne aufgebockt einschalten, Aufstehen am Tisch.",
+      "Firmware-Grenzen Coxa ±35°, Femur ≤ +60° beachten (Rumpf-Prüfung)."
+     ],
+     "warum": "Erst mit kalibrierten Servos stehen alle sechs Füße gleichzeitig auf dem Boden.",
+     "fallen": [
+      "Firmware-Hinsetzen (Coxa 90°) fährt die Beine in den Rumpf – vorher anpassen."
+     ]
+    }
+   ]
+  }
+ ],
+ "schrauben_frei": [
+  "leg_1_tibia__tibia>"
+ ]
+}

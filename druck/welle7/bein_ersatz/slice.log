@@ -1,0 +1,3 @@
+[2026-12-14 12:42:25.975050] [0x000000016eb63000] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 8
+[2026-12-14 12:42:25.990153] [0x000000016ff9f000] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 8
+[2026-12-14 12:42:27.416230] [0x00000001ed5c1d80] [error]   [GCodeProcessor.cpp:6045 process_T] Invalid T command (T65535).

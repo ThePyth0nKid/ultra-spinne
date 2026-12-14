@@ -1,0 +1,84 @@
+{
+ "ziel": "welle7_fuss_a_test.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "fuss_A_rahmen_l045",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 73,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.8 mm frei, 64 mm² in 13.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 73 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_rahmen_l060",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 68,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.8 mm frei, 67 mm² in 13.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 68 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_halter_links_l045",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_halter_rechts_l045",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_halter_links_l060",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_halter_rechts_l060",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "gelb",
+   "text": "Brücken 5–10 mm ohne Stützen (fuss_A_rahmen_l045, fuss_A_rahmen_l060): Unterseite wird rau, Funktion prüfen"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle7_fuss_a_test.pruefung.png",
+ "sha256": "c2998681382b344f9af720b8b3f5a3412c15be01b33dfe7b92ede22d2e79ea92"
+}

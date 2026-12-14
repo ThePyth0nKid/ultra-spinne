@@ -1,0 +1,11 @@
+vorlage/
+.venv/
+.cad/
+__pycache__/
+*.pyc
+.DS_Store
+*.gcode
+*.tmp
+_*.stl
+modell/
+docs/fotos/kontakt_*.jpg

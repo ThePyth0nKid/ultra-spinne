@@ -1,0 +1,124 @@
+{
+ "teil": "femur",
+ "einsatz": "ruthex GE-M3X5.7",
+ "loch_d": 4.0,
+ "pruefung": {
+  "gueltig": true,
+  "loecher_vorher": 8,
+  "loecher_ruthex_nachher": 8,
+  "alte_loecher_uebrig": 0,
+  "volumen_plus_mm3": 319.4,
+  "volumen_plus_soll_mm3": 320.4,
+  "ergebnis": "ok",
+  "netz": {
+   "dicht": true,
+   "toleranz_mm": 0.01
+  }
+ },
+ "loecher": [
+  {
+   "mitte": [
+    24.3,
+    5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    -24.3,
+    -5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    24.3,
+    -5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    81.3,
+    -5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    32.7,
+    5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    -24.3,
+    5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    32.7,
+    -5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  },
+  {
+   "mitte": [
+    81.3,
+    5.25,
+    8.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "tiefe_mm": 12.0
+  }
+ ]
+}

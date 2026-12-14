@@ -1,0 +1,224 @@
+{
+ "ziel": "lage",
+ "ergebnis": "rot",
+ "teile": [
+  {
+   "teil": "bottom_stiffeners_auf",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 806,
+   "hoehe_mm": 12.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "Brücke 124.0 mm frei, 1552 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.3 mm frei, 52 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.3 mm frei, 52 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 124.0 mm frei, 1552 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.3 mm frei, 52 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.3 mm frei, 52 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 7.5 mm frei, 51 mm² in 2.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "bottom_stiffeners_kopf",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 2495,
+   "hoehe_mm": 12.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "top_stiffeners_auf",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 223,
+   "hoehe_mm": 9.6,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "Brücke 132.0 mm frei, 1005 mm² in 3.6 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 20.2 mm frei, 79 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 20.2 mm frei, 75 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "Brücke 8.2 mm frei, 114 mm² in 4.6 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 20.2 mm frei, 79 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 20.2 mm frei, 75 mm² in 2.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 132.0 mm frei, 945 mm² in 3.6 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "top_stiffeners_kopf",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1591,
+   "hoehe_mm": 9.6,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "Brücke 12.2 mm frei, 148 mm² in 4.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "Brücke 12.2 mm frei, 148 mm² in 4.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    }
+   ]
+  }
+ ],
+ "hinweise": [],
+ "bild": "teile.pruefung.png"
+}

@@ -1,0 +1,39 @@
+{
+ "ziel": "welle5_c_obere_versteifung.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "top_stiffeners",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 1620,
+   "hoehe_mm": 9.6,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 34 mm² in 2.9 mm Höhe"
+    }
+   ]
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle5_c_obere_versteifung.pruefung.png",
+ "sha256": "c0398acd2ab0cbe35fc7d7f204602a4f03038363142e4d31c78a30d1ec90bd44"
+}

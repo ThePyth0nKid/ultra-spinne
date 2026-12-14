@@ -1,0 +1,62 @@
+{
+ "ziel": "welle5_b_kalibrierset.gcode.3mf",
+ "ergebnis": "gruen",
+ "teile": [
+  {
+   "teil": "winkelscheibe_1",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 6435,
+   "hoehe_mm": 2.6,
+   "funde": []
+  },
+  {
+   "teil": "winkelscheibe_2",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 6435,
+   "hoehe_mm": 2.6,
+   "funde": []
+  },
+  {
+   "teil": "scheibenhalter_1",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 397,
+   "hoehe_mm": 10.0,
+   "funde": []
+  },
+  {
+   "teil": "scheibenhalter_2",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 397,
+   "hoehe_mm": 10.0,
+   "funde": []
+  },
+  {
+   "teil": "zeiger_1",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 294,
+   "hoehe_mm": 4.0,
+   "funde": []
+  },
+  {
+   "teil": "zeiger_2",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 294,
+   "hoehe_mm": 4.0,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle5_b_kalibrierset.pruefung.png",
+ "sha256": "7c1095a399cc2ce2a3bcd466c969decf7abb35b18db8341309ea1567dc8f135f"
+}

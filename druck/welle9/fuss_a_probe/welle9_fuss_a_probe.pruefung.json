@@ -1,0 +1,56 @@
+{
+ "ziel": "welle9_fuss_a_probe.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "fuss_A_halter_links_l045",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 937,
+   "hoehe_mm": 11.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_rahmen_l045",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 73,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schlank: 73 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_rahmen_l060",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 68,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schlank: 68 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_halter_rechts_l045",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 937,
+   "hoehe_mm": 9.1,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle9_fuss_a_probe.pruefung.png",
+ "sha256": "0f0872c877fc0735e601ea84e4bbde0ae9629eac459df1feea09e3ee9ebcfc1c"
+}

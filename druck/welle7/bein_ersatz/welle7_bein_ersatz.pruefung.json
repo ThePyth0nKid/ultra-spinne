@@ -1,0 +1,83 @@
+{
+ "ziel": "welle7_bein_ersatz.gcode.3mf",
+ "ergebnis": "rot",
+ "teile": [
+  {
+   "teil": "tibia_ruthex",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1806,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 29 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 969 mm² in 9.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 16 mm² in 38.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 16 mm² in 28.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 16 mm² in 38.8 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 16 mm² in 28.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.5 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.5 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.5 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.5 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "femur_ruthex",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "gelb",
+   "text": "Stützen an (Schwelle 30°) für tibia_ruthex: Vorschau im Slicer ansehen, ob sie dort wirklich entstehen"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen an, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle7_bein_ersatz.pruefung.png",
+ "sha256": "3a049b3e3dbd145be028a415d4603b3d6243038e85580991c7fbc792900b0dbd"
+}

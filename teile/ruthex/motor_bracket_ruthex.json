@@ -1,0 +1,102 @@
+{
+ "teil": "motor_bracket",
+ "einsatz": "ruthex GE-M3X5.7",
+ "loch_d": 4.0,
+ "pruefung": {
+  "gueltig": true,
+  "loecher_vorher": 6,
+  "loecher_ruthex_nachher": 8,
+  "alte_loecher_uebrig": 0,
+  "volumen_plus_mm3": 69.9,
+  "volumen_plus_soll_mm3": 70.2,
+  "ergebnis": "warnung",
+  "netz": {
+   "dicht": true,
+   "toleranz_mm": 0.01
+  }
+ },
+ "loecher": [
+  {
+   "mitte": [
+    19.4,
+    -5.0,
+    4.0
+   ],
+   "achse": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "tiefe_mm": 7.0
+  },
+  {
+   "mitte": [
+    19.4,
+    5.0,
+    4.0
+   ],
+   "achse": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "tiefe_mm": 7.0
+  },
+  {
+   "mitte": [
+    -5.0,
+    5.0,
+    2.74
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 5.47,
+   "warnung": "Loch 5.5 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    -5.0,
+    -5.0,
+    2.74
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 5.47,
+   "warnung": "Loch 5.5 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    5.0,
+    5.0,
+    2.74
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 5.47,
+   "warnung": "Loch 5.5 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    5.0,
+    -5.0,
+    2.74
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 5.47,
+   "warnung": "Loch 5.5 mm < 6.2 mm: ruthex (5,7) steht über"
+  }
+ ]
+}

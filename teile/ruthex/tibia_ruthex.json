@@ -1,0 +1,118 @@
+{
+ "teil": "tibia",
+ "einsatz": "ruthex GE-M3X5.7",
+ "loch_d": 4.0,
+ "pruefung": {
+  "gueltig": true,
+  "loecher_vorher": 7,
+  "loecher_ruthex_nachher": 7,
+  "alte_loecher_uebrig": 0,
+  "volumen_plus_mm3": 131.5,
+  "volumen_plus_soll_mm3": 131.8,
+  "ergebnis": "warnung",
+  "netz": {
+   "dicht": true,
+   "toleranz_mm": 0.05
+  }
+ },
+ "loecher": [
+  {
+   "mitte": [
+    0.0,
+    18.34,
+    -29.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 6.0,
+   "warnung": "Loch 6.0 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    0.0,
+    -1.66,
+    -29.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 6.0,
+   "warnung": "Loch 6.0 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    0.0,
+    8.34,
+    -29.0
+   ],
+   "achse": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tiefe_mm": 6.0,
+   "warnung": "Loch 6.0 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    -5.0,
+    40.69,
+    5.0
+   ],
+   "achse": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "tiefe_mm": 5.37,
+   "warnung": "Loch 5.4 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    -5.0,
+    40.69,
+    -5.0
+   ],
+   "achse": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "tiefe_mm": 5.38,
+   "warnung": "Loch 5.4 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    5.0,
+    40.69,
+    -5.0
+   ],
+   "achse": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "tiefe_mm": 5.38,
+   "warnung": "Loch 5.4 mm < 6.2 mm: ruthex (5,7) steht über"
+  },
+  {
+   "mitte": [
+    5.0,
+    40.69,
+    5.0
+   ],
+   "achse": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "tiefe_mm": 5.37,
+   "warnung": "Loch 5.4 mm < 6.2 mm: ruthex (5,7) steht über"
+  }
+ ]
+}

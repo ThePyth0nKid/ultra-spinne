@@ -1,0 +1,416 @@
+{
+ "ziel": "nacht1_femur_tibia.gcode.3mf",
+ "ergebnis": "rot",
+ "teile": [
+  {
+   "teil": "tibia_1",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_2",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_3",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_4",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_5",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "tibia_6",
+   "stufe": "rot",
+   "stand": "gruen",
+   "auflage_mm2": 1797,
+   "hoehe_mm": 42.0,
+   "funde": [
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 967 mm² in 11.3 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 31 mm² in 18.8 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 16 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 30 mm² in 0.7 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 29.0 mm Höhe"
+    },
+    {
+     "stufe": "rot",
+     "text": "steiler Überhang 17 mm² in 39.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 28.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 5 mm² in 38.4 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "femur_1",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_2",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_3",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_4",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_5",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  },
+  {
+   "teil": "femur_6",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 1525,
+   "hoehe_mm": 14.0,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "rot",
+   "text": "Stützen sind AUS, aber tibia_1, tibia_2, tibia_3, tibia_4, tibia_5, tibia_6 haben Flächen in der Luft"
+  },
+  {
+   "stufe": "rot",
+   "text": "„Leerfahrten über Wände vermeiden“ (reduce_crossing_wall) ist aus – PETG tropft auf fertige Teile"
+  },
+  {
+   "stufe": "gelb",
+   "text": "12 Teile auf einer Platte (höchstens 6): viele Inseln = viele Fäden"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim auto_brim 5.0 mm"
+  }
+ ],
+ "bild": "nacht1_femur_tibia.pruefung.png",
+ "sha256": "c50df51839fa8f1c706094a68b21d3b226e318874d31a6561318e20c975d382f"
+}

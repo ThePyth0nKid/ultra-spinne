@@ -1,0 +1,67 @@
+{
+ "ziel": "welle3_probe.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "fuss_A_rahmen",
+   "stufe": "gelb",
+   "stand": "gelb",
+   "auflage_mm2": 79,
+   "hoehe_mm": 22.9,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.8 mm frei, 62 mm² in 13.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schlank: 79 mm² Auflage, 22.9 mm hoch – Brim nötig"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_halter_links",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_halter_rechts",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 931,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "femur_clip_10",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 81,
+   "hoehe_mm": 8.0,
+   "funde": []
+  },
+  {
+   "teil": "tibia_clip_46",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 72,
+   "hoehe_mm": 8.0,
+   "funde": []
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "gelb",
+   "text": "Brücken 5–10 mm ohne Stützen (fuss_A_rahmen): Unterseite wird rau, Funktion prüfen"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle3_probe.pruefung.png",
+ "sha256": "f9f2b15542a7fa7cb48e17e840517c0d38db373ff8a1c72d0e0eb57edfd7a676"
+}

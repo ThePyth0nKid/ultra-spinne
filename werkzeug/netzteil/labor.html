@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultra-Labor · Netzteil</title>
+<style>
+  :root { --bg:#0d0f12; --panel:#161a20; --linie:#262c35; --text:#e6e8eb; --leise:#8a93a0;
+          --gold:#e8b341; --gruen:#3fcf8e; --rot:#ff5a4f; --blau:#4fb3ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 -apple-system, "SF Pro Text", system-ui, sans-serif; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:14px 22px; border-bottom:1px solid var(--linie); }
+  header h1 { margin:0; font-size:17px; letter-spacing:.04em; }
+  header h1 span { color:var(--gold); }
+  #geraet { color:var(--leise); font-size:13px; }
+  main { display:grid; grid-template-columns: minmax(420px, 1fr) minmax(380px, 520px); gap:18px; padding:18px 22px; }
+  .karte { background:var(--panel); border:1px solid var(--linie); border-radius:12px; padding:16px 18px; }
+  .karte h2 { margin:0 0 12px; font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--leise); font-weight:600; }
+  .werte { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .wert { text-align:center; padding:10px 0; }
+  .wert b { display:block; font:600 44px/1.1 "SF Mono", ui-monospace, monospace; font-variant-numeric:tabular-nums; }
+  .wert small { color:var(--leise); }
+  #wV b { color:var(--gold); } #wA b { color:var(--blau); } #wW b { color:var(--text); }
+  .status { display:flex; gap:10px; align-items:center; justify-content:center; margin-top:6px; }
+  .pille { padding:3px 12px; border-radius:99px; font-size:12px; font-weight:700; letter-spacing:.06em; border:1px solid var(--linie); }
+  .an { background:rgba(63,207,142,.15); color:var(--gruen); border-color:var(--gruen); }
+  .aus { color:var(--leise); }
+  .cc { background:rgba(255,90,79,.15); color:var(--rot); border-color:var(--rot); }
+  .cv { background:rgba(232,179,65,.12); color:var(--gold); border-color:var(--gold); }
+  canvas { width:100%; height:220px; display:block; }
+  .zeile { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:8px 0; }
+  label { color:var(--leise); font-size:13px; min-width:120px; }
+  input[type=number], input[type=text] { background:#0d0f12; color:var(--text); border:1px solid var(--linie); border-radius:8px; padding:8px 10px; width:110px; font:inherit; }
+  input[type=text] { width:200px; }
+  button { background:#222833; color:var(--text); border:1px solid var(--linie); border-radius:8px; padding:8px 14px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--gold); }
+  button.gross { padding:12px 22px; font-weight:700; }
+  #knopfAn { border-color:var(--gruen); color:var(--gruen); }
+  #knopfAus { background:var(--rot); border-color:var(--rot); color:#fff; }
+  .hinweis { color:var(--leise); font-size:13px; }
+  #meldung { min-height:20px; color:var(--gold); font-size:13px; }
+  #protokoll { max-height:170px; overflow:auto; font:12px/1.6 ui-monospace, monospace; color:var(--leise); }
+  #protokoll div b { color:var(--text); font-weight:500; }
+  .lektionen { display:flex; flex-direction:column; gap:10px; }
+  .lektion { border:1px solid var(--linie); border-radius:10px; overflow:hidden; }
+  .lektion > button { width:100%; text-align:left; border:0; border-radius:0; background:transparent; padding:12px 14px; display:flex; justify-content:space-between; }
+  .lektion.offen > button { background:#1c2129; }
+  .lektion .inhalt { display:none; padding:4px 16px 14px; }
+  .lektion.offen .inhalt { display:block; }
+  .lektion h3 { margin:14px 0 6px; font-size:14px; color:var(--gold); }
+  .lektion p { margin:6px 0; }
+  .lektion ul { margin:6px 0; padding-left:20px; }
+  .schritt { display:flex; gap:10px; align-items:flex-start; padding:6px 0; border-top:1px dashed var(--linie); }
+  .schritt input { margin-top:4px; accent-color:var(--gruen); }
+  .schritt.fertig span { color:var(--leise); text-decoration:line-through; }
+  .fortschritt { color:var(--leise); font-size:12px; }
+  .warn { border-left:3px solid var(--rot); padding:6px 10px; background:rgba(255,90,79,.07); margin:8px 0; }
+  .merke { border-left:3px solid var(--gold); padding:6px 10px; background:rgba(232,179,65,.07); margin:8px 0; }
+  .aktion { margin:6px 0; }
+  code { font:13px ui-monospace, monospace; color:var(--gold); }
+  .marken { font-size:13px; }
+  .marken td { padding:3px 10px 3px 0; font-variant-numeric:tabular-nums; }
+  @media (max-width: 980px) { main { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>ULTRA-LABOR · <span>Netzteil</span></h1>
+  <div style="display:flex;gap:18px;align-items:center"><a href="(private Vorschau-Seite, nicht öffentlich)" target="_blank" rel="noopener" style="color:var(--gold);font-size:13px">Lernbuch mit Bildern ↗</a><div id="geraet">verbinde …</div></div>
+</header>
+<main>
+  <section style="display:flex;flex-direction:column;gap:18px">
+    <div class="karte">
+      <h2>Live am Ausgang</h2>
+      <div class="werte">
+        <div class="wert" id="wV"><b>–</b><small>Volt (Spannung)</small></div>
+        <div class="wert" id="wA"><b>–</b><small>Ampere (Strom)</small></div>
+        <div class="wert" id="wW"><b>–</b><small>Watt (Leistung)</small></div>
+      </div>
+      <div class="status">
+        <span class="pille" id="pAusgang">–</span>
+        <span class="pille" id="pModus">–</span>
+        <span class="hinweis" id="soll">–</span>
+      </div>
+    </div>
+
+    <div class="karte">
+      <h2>Verlauf (letzte 60 s) · <span style="color:var(--gold)">Volt</span> / <span style="color:var(--blau)">Ampere</span></h2>
+      <canvas id="kurve" width="1000" height="220"></canvas>
+    </div>
+
+    <div class="karte">
+      <h2>Bedienen</h2>
+      <div class="zeile"><label>Spannung (V)</label><input id="eV" type="number" step="0.1" min="0"><button onclick="setzen('volt')">einstellen</button></div>
+      <div class="zeile"><label>Strombegrenzung (A)</label><input id="eA" type="number" step="0.05" min="0"><button onclick="setzen('curr')">einstellen</button></div>
+      <div class="zeile" style="margin-top:14px">
+        <button class="gross" id="knopfAn" onclick="ausgang(true)">Ausgang AN</button>
+        <button class="gross" id="knopfAus" onclick="ausgang(false)">AUS (Leertaste)</button>
+      </div>
+      <div class="zeile"><label>Marke setzen</label><input id="eMarke" type="text" placeholder="z. B. Servo Ruhe"><button onclick="marke()">Marke</button></div>
+      <div id="meldung"></div>
+      <details style="margin-top:8px">
+        <summary class="hinweis">Sicherheitsgrenze (aktuell <span id="grenzeText">–</span>)</summary>
+        <div class="zeile"><label>max. Volt</label><input id="gV" type="number" step="0.1"><label style="min-width:auto">max. Ampere</label><input id="gA" type="number" step="0.1"><button onclick="grenzen()">übernehmen</button></div>
+        <p class="hinweis">Die Anwendung lehnt jeden Sollwert darüber ab. Ändern geht nur bei ausgeschaltetem Ausgang und nur nach unten: Die feste Obergrenze von 8,4 V / 3,0 A steht im Programm. Auch wenn jemand am Drehknopf des Geräts höher dreht, setzt die Anwendung den Wert zurück und schaltet aus.</p>
+        <p class="hinweis"><b>Wächter:</b> Schließt du diese Seite, ist der Ausgang nach 15 s aus. Nach 10 min ohne Bedienung ebenfalls.</p>
+      </details>
+    </div>
+
+    <div class="karte">
+      <h2>Marken</h2>
+      <table class="marken" id="marken"></table>
+    </div>
+
+    <div class="karte">
+      <h2>Protokoll</h2>
+      <div id="protokoll"></div>
+      <p class="hinweis">Jede Messung mit eingeschaltetem Ausgang landet als CSV in <code>messungen/netzteil/</code>. Claude kann sie danach auswerten.</p>
+    </div>
+  </section>
+
+  <section class="karte">
+    <h2>Lernpfad <span class="fortschritt" id="fortschritt"></span></h2>
+    <div class="lektionen" id="lektionen"></div>
+  </section>
+</main>
+
+<script>
+const LEKTIONEN = [
+{ titel: "0 · Das Gerät kennenlernen", inhalt: `
+<p>Dein <b>Kiprim DC310S</b> ist ein Labornetzteil: Es liefert Gleichstrom (DC) von 0 bis 30 V und 0 bis 10 A. Anders als ein Steckernetzteil kannst du beides einstellen.</p>
+<h3>Die Front</h3>
+<ul>
+<li><b>V</b>: Spannung einstellen. <b>I</b>: Strombegrenzung einstellen. Den Wert änderst du mit dem blauen Drehknopf.</li>
+<li><b>OVP / OCP</b>: Überspannungs- und Überstromschutz. Wird die Schwelle überschritten, schaltet das Gerät ab.</li>
+<li><b>On/Off</b> unter dem Drehknopf: schaltet den Ausgang. Gleichwertig mit dem Knopf hier links.</li>
+<li>Buchsen: <b>schwarz = Minus (−)</b>, <b>grün = Erde/Schutzleiter</b> (brauchen wir nicht), <b>rot = Plus (+)</b>.</li>
+<li><b>USB vorne links</b>: Ladebuchse mit 5 V / 1 A, zum Beispiel für ein Handy oder eine kleine Schaltung. Sie ist kein Datenanschluss.</li>
+<li><b>USB hinten</b>: Darüber sprechen Mac und Netzteil miteinander. Die Anwendung hier liest es so aus und stellt es ein.</li>
+</ul>
+<div class="merke">Grundregel: <b>Erst einstellen, dann anschließen, dann einschalten.</b> Beim Umstecken ist der Ausgang immer AUS.</div>
+`, schritte: [
+  "Messleitungen stecken: rot in Plus, schwarz in Minus. Grün bleibt frei.",
+  "Die Krokodilklemmen dürfen sich nicht berühren. Leg sie getrennt auf den Tisch.",
+  "Hier oben rechts steht „KIPRIM,DC310S“. Mac und Netzteil sprechen miteinander."
+]},
+{ titel: "1 · Spannung, Strom, Leistung", inhalt: `
+<p>Stell dir einen Wasserschlauch vor:</p>
+<ul>
+<li><b>Spannung (Volt, V)</b> ist der <i>Druck</i>. Das Netzteil hält ihn konstant.</li>
+<li><b>Strom (Ampere, A)</b> ist die <i>Menge pro Sekunde</i>. Die bestimmt der Verbraucher, nicht das Netzteil.</li>
+<li><b>Leistung (Watt, W)</b> = Volt × Ampere. Daraus entsteht Bewegung, Licht oder Wärme.</li>
+<li><b>Widerstand (Ohm, Ω)</b> ist die Engstelle im Schlauch. <b>Ohmsches Gesetz: I = U / R</b>.</li>
+</ul>
+<h3>Die zwei Betriebsarten</h3>
+<p><span class="pille cv">CV</span> <b>Konstantspannung</b>: Normalfall. Die Spannung steht, der Strom ergibt sich.</p>
+<p><span class="pille cc">CC</span> <b>Konstantstrom</b>: Der Verbraucher will mehr Strom als erlaubt. Das Netzteil senkt dann die Spannung, bis genau die Strombegrenzung fließt. <b>Das ist dein Sicherheitsnetz.</b> Bei einem Kurzschluss raucht nichts, es fließt nur der eingestellte Strom.</p>
+<div class="merke">Die Strombegrenzung stellt man immer knapp über das ein, was das Bauteil braucht. Bei einem Fehler wird es dann nicht heiß.</div>
+`, schritte: [
+  "Rechne im Kopf: 6 V an einer Last mit 2 A, wie viel Watt? (Lösung: 12 W)",
+  "Rechne: 5 V an 220 Ω, wie viel Strom? (Lösung: 5 / 220 ≈ 0,023 A = 23 mA)"
+]},
+{ titel: "2 · Erste Spannung ohne Last", inhalt: `
+<p>Nichts angeschlossen, Klemmen getrennt. Wir schalten ein und sehen, dass Spannung anliegt, aber kein Strom fließt. Der Kreis ist offen, das Wasser hat keinen Weg.</p>
+<div class="aktion"><button onclick="vorgabe(5.0, 0.2)">Vorgabe laden: 5,0 V / 0,2 A</button></div>
+<p>Dann <b>Ausgang AN</b>. Erwartung: ca. 5,00 V, 0,000 A, Modus CV.</p>
+<h3>Mit dem Multimeter gegenprüfen (Kaiweets KM601)</h3>
+<ul><li>Schwarze Messspitze in <b>COM</b>, rote in <b>V/Ω</b>. Drehschalter bzw. AUTO auf Gleichspannung (V mit gerader Linie).</li>
+<li>Rot an die rote Klemme, schwarz an die schwarze. Das Multimeter sollte dasselbe zeigen wie die Anwendung, auf etwa 0,02 V genau.</li></ul>
+<p>Danach <b>Ausgang AUS</b>.</p>
+`, schritte: [
+  "Vorgabe geladen, Ausgang AN, gemessen ≈ 5 V und 0 A.",
+  "Multimeter zeigt dieselbe Spannung.",
+  "Ausgang AUS."
+]},
+{ titel: "3 · LED mit Vorwiderstand: Ohm live", inhalt: `
+<p><b>Was du nimmst:</b> Steckbrett, 1 rote LED, 1 Widerstand 220 Ω (Farbringe rot-rot-braun bzw. rot-rot-schwarz-schwarz), 2 Steckbrücken.</p>
+<ul>
+<li>LED: <b>langes Bein = Plus (Anode)</b>, kurzes Bein bzw. abgeflachte Seite = Minus.</li>
+<li>Reihe: rote Klemme → Widerstand → langes LED-Bein → kurzes LED-Bein → schwarze Klemme.</li>
+</ul>
+<div class="aktion"><button onclick="vorgabe(5.0, 0.05)">Vorgabe laden: 5,0 V / 0,05 A</button></div>
+<p><b>Rechnung vorher:</b> Die rote LED „verbraucht“ ca. 2 V. Am Widerstand bleiben 3 V → I = 3 V / 220 Ω ≈ <b>14 mA</b>. Schau, ob die Anzeige ≈ 0,014 A zeigt.</p>
+<h3>Versuch: Spannung hochdrehen</h3>
+<p>Stell 3, 4, 5 V ein und setz jeweils eine Marke. Der Strom steigt ungefähr gerade an, das ist Ohm.</p>
+<div class="warn">Ohne Widerstand würde die LED sofort sterben. Die Strombegrenzung von 0,05 A schützt sie trotzdem, probier es aber nicht absichtlich.</div>
+`, schritte: [
+  "Schaltung gesteckt, Ausgang noch AUS.",
+  "Ausgang AN, LED leuchtet, Strom ≈ 14 mA.",
+  "Marken bei 3 V, 4 V und 5 V gesetzt.",
+  "Ausgang AUS."
+]},
+{ titel: "4 · Kurzschluss ohne Angst: CC sehen", inhalt: `
+<p>Bei einem Labornetzteil ist ein Kurzschluss mit kleiner Strombegrenzung harmlos und lehrreich.</p>
+<div class="aktion"><button onclick="vorgabe(5.0, 0.30)">Vorgabe laden: 5,0 V / 0,30 A</button></div>
+<ol><li>Ausgang AUS. Rote und schwarze Krokodilklemme direkt zusammenklemmen.</li>
+<li>Ausgang AN. Erwartung: Spannung fällt auf fast 0 V, Strom genau 0,30 A, Modus <span class="pille cc">CC</span>.</li>
+<li>Marke „Kurzschluss“, dann Ausgang AUS und Klemmen lösen.</li></ol>
+<div class="merke">Genau das passiert später, wenn ein Servo blockiert: Er zieht so viel er kann, und die Strombegrenzung entscheidet, ob etwas heiß wird.</div>
+`, schritte: [
+  "Kurzschluss gesteckt (Ausgang AUS).",
+  "Ausgang AN: CC, 0,30 A, ≈ 0 V.",
+  "Ausgang AUS, Klemmen gelöst."
+]},
+{ titel: "5 · Ein Servo am Netzteil", inhalt: `
+<p><b>Was du nimmst:</b> 1 × GXservo 40 kg HV, den <b>ReadyToSky-Servotester</b>, 2 Steckbrücken, die Messleitungen mit Krokodilklemmen.</p>
+<p><b>Was das Etikett sagt:</b> 500–2500 µs Pulsbreite = 180°, 36 kg·cm bei 6 V, 40 kg·cm bei 7,4 V, 70 g. Den Strom schreibt der Hersteller nicht drauf, den messen wir.</p>
+<h3>Servokabel lesen</h3>
+<ul><li><b>Braun</b> = Minus (GND)</li>
+<li><b>Rot</b> = Plus</li>
+<li><b>Orange</b> = Signal (die Pulse, die dem Servo sagen, wohin)</li></ul>
+<h3>Aufbau mit dem Servotester</h3>
+<ol><li>Servo in Ausgang <b>1</b> des Testers stecken: Braun zum Rand mit „−“, Orange zur Signal-Seite (Beschriftung am Tester ansehen).</li>
+<li>Den Eingang des Testers (<b>4,8–6 V</b>) mit zwei Steckbrücken versorgen: rote Klemme an „+“, schwarze an „−“.</li>
+<li>Der Strom für den Servo fließt durch den Tester, das Netzteil misst also alles.</li></ol>
+<div class="warn">Der Tester verträgt höchstens 6 V. Darum bleibt diese Lektion bei 6,0 V. 7,4 V testen wir später mit der Servo2040.</div>
+<div class="aktion"><button onclick="vorgabe(6.0, 1.5)">Vorgabe laden: 6,0 V / 1,5 A</button></div>
+<h3>Messplan</h3>
+<ol><li><b>Ruhe</b>: Tester an, Servo in der Mitte (1500 µs), nichts dran. Marke „Ruhe“. Erwartung: wenige 10 mA.</li>
+<li><b>Halten</b>: Drehknopf auf ca. 1000 µs, Servo steht still. Marke „Halten“.</li>
+<li><b>Bewegung</b>: am Tester den Auto-Modus wählen (Taste „Select“), der Servo schwenkt selbst hin und her. Marke „Bewegung“. Achte auf die Spitzen in der Kurve.</li>
+<li><b>Last</b>: Horn mit einem Hebel <i>kurz</i> (max. 2 s) gegenhalten. Marke „Last“. Rutscht die Anzeige auf CC, ist der Servo stärker als 1,5 A.</li>
+<li>Danach Strombegrenzung in Schritten auf 2,0, dann 2,5 A und wiederholen.</li></ol>
+<div class="warn">Finger weg vom Horn. Ein 40-kg-Servo klemmt Finger richtig ein. Gegenhalten nur mit einem Holz- oder Kunststoffhebel. Blockieren nie länger als 2 s, sonst wird der Motor heiß.</div>
+<div class="merke">Aus diesen Zahlen rechnen wir die Spinne: 18 Servos × Strom beim Laufen ergibt Akku, Kabelquerschnitt und Sicherung.</div>
+`, schritte: [
+  "Servo am Tester, Tester am Netzteil, Ausgang AUS.",
+  "Vorgabe 6,0 V / 1,5 A geladen.",
+  "Marke „Ruhe“ gesetzt.",
+  "Ausgang AN, Tester zeigt die Pulsbreite.",
+  "Marken „Halten“, „Bewegung“, „Last“ gesetzt.",
+  "Mit 2,0 A und 2,5 A wiederholt.",
+  "Ausgang AUS. Claude wertet die CSV aus."
+]},
+{ titel: "6 · Messen für die Spinne (vor dem nächsten Druck)", inhalt: `
+<p>Wir drucken erst wieder, wenn diese Maße stimmen. Jedes Foto bitte <b>gerade von oben auf der Schneidematte</b>, dann kann Claude am Raster nachmessen.</p>
+<h3>Der Messschieber in 30 Sekunden</h3>
+<ul>
+<li><b>Große untere Schnäbel</b>: Außenmaß (Board-Kante, Servo-Breite).</li>
+<li><b>Kleine obere Schnäbel</b>: Innenmaß (Lochdurchmesser, Abstand zwischen Wänden). Spreizen, nicht drücken.</li>
+<li><b>Stange hinten</b>: Tiefe (wie tief ein Loch ist).</li>
+<li>Vor jeder Messung Schnäbel zu und <b>ZERO</b> drücken.</li>
+<li><b>Mittenabstand zweier Löcher</b> = obere Schnäbel in beide Löcher, auseinanderspreizen, Wert ablesen, <b>minus ein Lochdurchmesser</b>.</li>
+</ul>
+<h3>Jetson-Löcher per Punktabdruck</h3>
+<p>Papier auf die Matte, Board mit der Unterseite drauf, mit spitzem Bleistift durch alle 4 Montagelöcher tupfen, Board weg, Foto. Das ist genauer als jede Messung von Hand.</p>
+<h3>Servo-Unterseite (für die Lagerdeckel)</h3>
+<p>Servo auf den Rücken legen, Foto der 4 Schrauben. Messen: Abstand der Schrauben (lange und kurze Seite) und wie dick der Deckel ist.</p>
+`, schritte: [
+  "Jetson: Punktabdruck aller 4 Löcher fotografiert.",
+  "Fuß-V3-Passtest gedruckt (Welle 1) und Variante 4,4 / 5,0 / 5,6 ausprobiert.",
+  "Servo-Unterseite: Foto + Schraubenabstände + Deckeldicke.",
+  "Kugellager F686ZZ: vorhanden? (sonst auf die Bestellliste)",
+  "Crimpzangen, Litze, Stecker, Akkus fotografiert.",
+  "SG90 gezählt, weitere kleine Servos gesucht.",
+  "Osmo: Höhe Schnellwechsel-Adapter (Lochmitte Finger bis Kamera-Auflage).",
+  "Lektion 5 gemessen (Servostrom)."
+]}
+];
+
+const erledigt = JSON.parse(localStorage.getItem("ultralabor_schritte") || "{}");
+let offen = Number(localStorage.getItem("ultralabor_offen") || 0);
+
+function lektionenZeichnen() {
+  const el = document.getElementById("lektionen"); el.innerHTML = "";
+  let summe = 0, fertig = 0;
+  LEKTIONEN.forEach((l, i) => {
+    const d = document.createElement("div"); d.className = "lektion" + (i === offen ? " offen" : "");
+    const n = l.schritte.filter((_, j) => erledigt[i + "_" + j]).length;
+    summe += l.schritte.length; fertig += n;
+    d.innerHTML = `<button><span>${l.titel}</span><span class="fortschritt">${n}/${l.schritte.length}</span></button><div class="inhalt">${l.inhalt}<h3>Abhaken</h3>${l.schritte.map((s, j) =>
+      `<label class="schritt ${erledigt[i+"_"+j] ? "fertig" : ""}"><input type="checkbox" data-k="${i}_${j}" ${erledigt[i+"_"+j] ? "checked" : ""}><span>${s}</span></label>`).join("")}</div>`;
+    d.querySelector("button").onclick = () => { offen = (offen === i ? -1 : i); localStorage.setItem("ultralabor_offen", offen); lektionenZeichnen(); };
+    d.querySelectorAll("input[type=checkbox]").forEach(cb => cb.onchange = () => {
+      erledigt[cb.dataset.k] = cb.checked; localStorage.setItem("ultralabor_schritte", JSON.stringify(erledigt)); lektionenZeichnen(); });
+    el.appendChild(d);
+  });
+  document.getElementById("fortschritt").textContent = `· ${fertig} von ${summe} Schritten`;
+}
+
+async function post(pfad, daten) {
+  const r = await fetch(pfad, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(daten) });
+  const j = await r.json(); meldung(j.ergebnis === "ok" ? "" : j.ergebnis); return j.ergebnis;
+}
+function meldung(t) { document.getElementById("meldung").textContent = t; }
+async function setzen(was) {
+  const v = parseFloat(document.getElementById(was === "volt" ? "eV" : "eA").value.replace(",", "."));
+  if (isNaN(v)) return meldung("Bitte eine Zahl eingeben.");
+  await post("/api/setzen", { [was]: v });
+}
+async function vorgabe(v, a) {
+  if (letzter.an) { meldung("Erst Ausgang AUS, dann Vorgabe laden."); return; }
+  const r1 = await post("/api/setzen", { volt: v, curr: a });
+  if (r1 === "ok") meldung(`Vorgabe geladen: ${v.toFixed(1)} V / ${a.toFixed(2)} A. Jetzt verdrahten, dann Ausgang AN.`);
+}
+async function ausgang(an) { await post("/api/ausgang", { an }); }
+async function marke() {
+  const t = document.getElementById("eMarke").value.trim() || "Marke";
+  await post("/api/marke", { text: t }); document.getElementById("eMarke").value = "";
+}
+async function grenzen() {
+  await post("/api/grenzen", { volt: parseFloat(gV.value), curr: parseFloat(gA.value) });
+}
+document.addEventListener("keydown", e => {
+  if (e.code === "Space" && !["INPUT"].includes(document.activeElement.tagName)) { e.preventDefault(); ausgang(false); }
+});
+
+let letzter = {};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+function fmt(x, n) { return (x ?? 0).toFixed(n).replace(".", ","); }
+function zeichneKurve(v) {
+  const c = document.getElementById("kurve"), g = c.getContext("2d");
+  const W = c.width = c.clientWidth * devicePixelRatio, H = c.height = 220 * devicePixelRatio;
+  g.clearRect(0, 0, W, H);
+  if (!v.length) return;
+  const tEnde = v[v.length - 1][0], tAnf = tEnde - 60;
+  const pkt = v.filter(p => p[0] >= tAnf);
+  const vMax = Math.max(1, ...pkt.map(p => p[1])) * 1.15, aMax = Math.max(0.05, ...pkt.map(p => p[2])) * 1.15;
+  g.strokeStyle = "#262c35"; g.lineWidth = 1;
+  for (let i = 1; i < 4; i++) { const y = H * i / 4; g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+  const x = t => (t - tAnf) / 60 * W;
+  function linie(idx, max, farbe) {
+    g.strokeStyle = farbe; g.lineWidth = 2 * devicePixelRatio; g.beginPath();
+    pkt.forEach((p, i) => { const y = H - p[idx] / max * H; i ? g.lineTo(x(p[0]), y) : g.moveTo(x(p[0]), y); }); g.stroke();
+  }
+  linie(1, vMax, "#e8b341"); linie(2, aMax, "#4fb3ff");
+  g.fillStyle = "#8a93a0"; g.font = `${11 * devicePixelRatio}px ui-monospace`;
+  g.fillText(`${fmt(vMax, 1)} V`, 6, 14 * devicePixelRatio);
+  g.textAlign = "right"; g.fillText(`${fmt(aMax, 2)} A`, W - 6, 14 * devicePixelRatio);
+}
+async function abfragen() {
+  try {
+    const r = await fetch("/api/status"); const d = await r.json(); const z = d.zustand; letzter = z;
+    document.getElementById("geraet").textContent = (z.geraet || "–") + (z.verbunden === false ? " · VERBINDUNG GESTÖRT" : "");
+    document.querySelector("#wV b").textContent = fmt(z.V, 2);
+    document.querySelector("#wA b").textContent = fmt(z.A, 3);
+    document.querySelector("#wW b").textContent = fmt(z.W, 2);
+    const pA = document.getElementById("pAusgang"); pA.textContent = z.an ? "AUSGANG AN" : "AUSGANG AUS"; pA.className = "pille " + (z.an ? "an" : "aus");
+    const pM = document.getElementById("pModus"); pM.textContent = z.modus; pM.className = "pille " + (z.modus === "CC" ? "cc" : z.modus === "CV" ? "cv" : "aus");
+    document.getElementById("soll").textContent = `Soll ${fmt(z.soll_V, 2)} V · Begrenzung ${fmt(z.grenze_A, 3)} A`;
+    document.getElementById("grenzeText").textContent = `${fmt(z.sicherheit.volt, 1)} V / ${fmt(z.sicherheit.curr, 1)} A`;
+    const eV = document.getElementById("eV"), eA = document.getElementById("eA");
+    if (document.activeElement !== eV && !eV.dataset.init) { eV.value = z.soll_V; eA.value = z.grenze_A; gV.value = z.sicherheit.volt; gA.value = z.sicherheit.curr; eV.dataset.init = 1; }
+    zeichneKurve(d.verlauf);
+    document.getElementById("protokoll").innerHTML = d.ereignisse.slice().reverse().map(e => `<div>${esc(e.uhr)} <b>${esc(e.text)}</b></div>`).join("");
+    document.getElementById("marken").innerHTML = d.marken.length ? "<tr><td>Sekunde</td><td>Marke</td><td>V</td><td>A</td></tr>" +
+      d.marken.slice().reverse().map(m => `<tr><td>${fmt(m.t, 1)}</td><td>${esc(m.text)}</td><td>${fmt(m.V, 2)}</td><td>${fmt(m.A, 3)}</td></tr>`).join("") : "<tr><td class='hinweis'>Noch keine Marken.</td></tr>";
+  } catch (e) { document.getElementById("geraet").textContent = "keine Verbindung zur Anwendung"; }
+}
+const gV = document.getElementById("gV"), gA = document.getElementById("gA");
+lektionenZeichnen(); abfragen(); setInterval(abfragen, 300);
+</script>
+</body>
+</html>

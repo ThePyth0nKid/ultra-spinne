@@ -1,0 +1,95 @@
+{
+ "ziel": "welle4a_untere_versteifung.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "bottom_stiffeners",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 2495,
+   "hoehe_mm": 12.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 60 mm² in 4.4 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "schräger Überhang 84 mm² in 2.7 mm Höhe"
+    }
+   ]
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle4a_untere_versteifung.pruefung.png",
+ "sha256": "837881c189123d13f842b3cd844be7ef6c859bc5b91b1da90d17ef5cc95ca8e8"
+}
