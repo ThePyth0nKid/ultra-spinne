@@ -250,6 +250,66 @@ def druckteile(kenn, ziel, luft=None, feder=False, kennung=0, endung=""):
     return m
 
 
+# --- Geteilter Rahmen (15.12.2026, nach Befund Welle 9) -------------------------------------------------------------
+# Die Kralle ist 11,2 mm breit, der Rahmen 5,9 mm: einteilig gibt es keine saubere Drucklage (kopfüber 6,8-mm-Brücke,
+# auf der Seite hängt die Kralle über). Deshalb: Rahmen flach auf der Seite (glatte Gleitflächen, keine Brücke, keine
+# Opferrippen) + Kralle als eigenes Teil, Schnittfläche unten. Der Rahmen steckt mit seinem Fuß 1 mm tief in einer Tasche
+# der Kralle (richtet aus, verdreht nicht), die Stahlstange geht durch den Rahmen 3 mm tief in die Kralle, dazu Kleber.
+HOLM_U = 1.5          # Unterholm: so tief reicht der Rahmen unter polster_o
+TASCHE_T = 1.0        # so tief steckt er in der Kralle
+TASCHE_LUFT = 0.10    # Spiel je Seite in der Tasche (Kleber füllt)
+STANGE_KRALLE = 3.0   # Stange reicht so weit zusätzlich in die Kralle
+
+
+def geteilt(teile, m, luft=None):
+    """Rahmen (einteilig, ohne Opferrippen) → (rahmen, kralle, stangenlänge) in Einbaulage."""
+    luft = f.RAHMEN_LUFT if luft is None else luft
+    r = teile["rahmen"]
+    rx = f.HEBEL_BREIT / 2 + f.HEBEL_LUFT - luft
+    fz = f.BRUECKE_Z + 2 * f.LUFT + f.SEITE - luft
+    unten = m["polster_o"] - HOLM_U - TASCHE_T
+    fuss = f.box(-rx, rx, unten, 0, f.ZC - fz, f.ZC + fz)
+    rahmen = r & fuss
+    tasche = f.box(-rx - TASCHE_LUFT, rx + TASCHE_LUFT, unten - TASCHE_LUFT, 0,
+                   f.ZC - fz - TASCHE_LUFT, f.ZC + fz + TASCHE_LUFT)
+    kralle = (r - tasche) & f.box(-30, 30, -300, m["polster_o"] - HOLM_U, -80, 30)
+    tief = m["polster_o"] - f.SITZ_UNTEN - STANGE_KRALLE
+    kralle -= f.zyl_y(tief, unten + 0.5, f.STANGE_PRESS)
+    rahmen -= f.zyl_y(unten - 0.5, m["polster_o"], f.STANGE_PRESS)
+    stange = round(m["stange"] + STANGE_KRALLE, 1)
+    return rahmen, kralle, stange
+
+
+def druckteile_geteilt(ziel, lufte=(0.30, 0.45), feder=True):
+    """Probe: Halbschalen (wie Welle 9) + je Spiel ein flacher Rahmen (Kerben 1, 2, …) + eine Kralle."""
+    from build123d import export_stl as stl
+    ziel = Path(ziel)
+    ziel.mkdir(parents=True, exist_ok=True)
+    teile, m = bauen("A", luft=lufte[0], feder=feder, opfer=False)
+    stl(auf_flanke(teile["halter_links"], -1, m), str(ziel / "fuss_A_halter_links.stl"))
+    stl(auf_flanke(teile["halter_rechts"], 1, m), str(ziel / "fuss_A_halter_rechts.stl"))
+    for i, luft in enumerate(lufte, 1):
+        t, _ = bauen("A", luft=luft, feder=feder, kennung=i, opfer=False)
+        rahmen, kralle, stange = geteilt(t, m, luft)
+        stl(flach(Rot(0, 90, 0) * rahmen), str(ziel / f"fuss_A_rahmen_l{round(luft * 100):03d}.stl"))
+        if i == 1:
+            stl(flach(Rot(-90, 0, 0) * kralle), str(ziel / "fuss_A_kralle.stl"))
+    return m, stange
+
+
+def flach(t):
+    bb = t.bounding_box()
+    return Pos(-bb.center().X, -bb.center().Y, -bb.min.Z) * t
+
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[1] == "geteilt":
+    # python cad/fuss_design.py geteilt <ziel> [luft1 luft2 …]
+    lufte = tuple(float(x) for x in sys.argv[3:]) or (0.30, 0.45)
+    m, stange = druckteile_geteilt(sys.argv[2], lufte)
+    print("Stange", stange, "mm")
+    sys.exit(0)
+
+
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[1] == "druck":
     # python cad/fuss_design.py druck <ziel> [A] [luft] [kennung] [feder 0/1]
     a = sys.argv

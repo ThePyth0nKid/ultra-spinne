@@ -33,6 +33,8 @@ AUSSCHLUSS = {
     "sim/pose_stehend.json": "erzeugt, absolute Pfade dieses Rechners (sim/LIESMICH.md)",
     "lernbuch/bilder/servo_zubehoer.jpg": "privater handschriftlicher Zettel unter den Teilen",
     "docs/START-Spinne-weiter-2026-11-28.md": "interne Übergabe-Notiz",
+    "PROJEKT.md": "interne Projektkarte (Gitea-Adresse im Tailnet)",
+    "MEDIEN.sha256": "interne Medienliste (NAS-Pfade im LAN)",
 }
 # Auf diese darf nichts mehr verweisen (privater Inhalt); erzeugte Dateien wie ultra.urdf dürfen genannt werden
 VERWEIS_VERBOTEN = {"lernbuch/bilder/servo_zubehoer.jpg", "docs/START-Spinne-weiter-2026-11-28.md"}

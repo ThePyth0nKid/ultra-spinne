@@ -1,0 +1,81 @@
+{
+ "ziel": "welle11_fuss_geteilt.gcode.3mf",
+ "ergebnis": "gelb",
+ "teile": [
+  {
+   "teil": "fuss_A_halter_links",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 937,
+   "hoehe_mm": 11.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_halter_rechts",
+   "stufe": "gruen",
+   "stand": "gruen",
+   "auflage_mm2": 937,
+   "hoehe_mm": 9.1,
+   "funde": []
+  },
+  {
+   "teil": "fuss_A_rahmen_l030",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 110,
+   "hoehe_mm": 6.2,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 4 mm² in 4.2 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 4 mm² in 4.2 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_rahmen_l045",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 102,
+   "hoehe_mm": 5.8,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 4 mm² in 4.0 mm Höhe"
+    },
+    {
+     "stufe": "gelb",
+     "text": "steiler Überhang 4 mm² in 4.0 mm Höhe"
+    }
+   ]
+  },
+  {
+   "teil": "fuss_A_kralle",
+   "stufe": "gelb",
+   "stand": "gruen",
+   "auflage_mm2": 57,
+   "hoehe_mm": 8.0,
+   "funde": [
+    {
+     "stufe": "gelb",
+     "text": "Brücke 6.3 mm frei, 83 mm² in 1.1 mm Höhe"
+    }
+   ]
+  }
+ ],
+ "hinweise": [
+  {
+   "stufe": "gelb",
+   "text": "Brücken 5–10 mm ohne Stützen (fuss_A_kralle): Unterseite wird rau, Funktion prüfen"
+  },
+  {
+   "stufe": "info",
+   "text": "Material Bambu PETG Basic @BBL P2S 0.4 nozzle, Düse 250 °C, Stützen aus, Brim outer_only 4.0 mm"
+  }
+ ],
+ "bild": "welle11_fuss_geteilt.pruefung.png",
+ "sha256": "5fc0bf50ed7f2bd515f4bc9e7ba9ab5d7926bc893bf0c4b5cdac6137ae201179"
+}

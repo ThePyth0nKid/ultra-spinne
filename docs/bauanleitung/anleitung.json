@@ -321,13 +321,13 @@
    "id": "em45",
    "name": "Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3)",
    "status": "gekauft",
-   "hinweis": "300er-Set"
+   "hinweis": "300er-Set, NUR Femur/Tibia (Ø 4,5) – nie in Ø 4,0"
   },
   {
    "id": "ruthex",
    "name": "Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0)",
    "status": "gekauft",
-   "hinweis": "für unsere eigenen Teile"
+   "hinweis": "Tüte 100 Stück (Werkstatt-Foto 111), 400 nachbestellt 14.12.; Grundplatte 32, Halter A je 6"
   },
   {
    "id": "f686zz",
@@ -577,8 +577,8 @@
      "id": "A5",
      "titel": "Muttern in die Grundplatte",
      "mal": 1,
-     "status": "wartet",
-     "wartet_auf": "Grundplatte gedruckt",
+     "status": "jetzt",
+     "wartet_auf": "",
      "teile": [
       [
        "grundplatte",
@@ -587,7 +587,7 @@
      ],
      "kleinteile": [
       [
-       "em45",
+       "ruthex",
        32
       ]
      ],
@@ -595,21 +595,30 @@
       "loet"
      ],
      "tun": [
-      "Platte umdrehen: 28 Muttern von UNTEN (Servolaschen und Versteifung).",
-      "Platte wenden: 4 Muttern von oben."
+      "Nur ruthex-Einsätze aus der Tüte (RX-M3×5,7, Loch Ø 4,0) – NICHT das bunte 300er-Kit (das ist für die Ø-4,5-Löcher von Femur/Tibia).",
+      "Platte über die LANGE Seite umdrehen (vorne bleibt vorne): 28 Einsätze von unten, Nummern laut Lageplan.",
+      "Nr 1–4 (orange): Loch nur 6,0 tief → Einsatz bündig, nicht tiefer drücken.",
+      "Nr 26 und 27 (rot): nur 0,45 mm Wand zum Servofenster → Spitze gerade, ohne Druck einsinken lassen.",
+      "Platte wenden: 4 Einsätze von oben (Nr 5–8, grün; dort hält später die Deck-Kette)."
      ],
      "warum": "Die Hüftservos hängen von unten in der Platte, ihre Laschen und die untere Versteifung schrauben von unten hinein.",
      "pruefen": [
-      "32 Muttern, alle bündig; keine Mutter steht über (sonst liegt der Servo schief)."
+      "32 Einsätze, alle bündig, keiner steht über.",
+      "26/27 ohne Riss zum Servofenster (sonst egal: dort klemmt später die Versteifung)."
      ],
-     "bild": "bilder/teile/base.jpg"
+     "bild": "bilder/schritte/A5.jpg",
+     "fallen": [
+      "Kit-Einsätze (5 mm außen) sprengen die Ø-4,0-Löcher.",
+      "Ein überstehender Einsatz kippt den Servo oder die Versteifung."
+     ],
+     "hinweis": "Lochplan aus teile/ruthex/base_ruthex.json (Welle 8), Nummer = Index + 1; Seite docs/pruefung/bilder/grundplatte_*.png."
     },
     {
      "id": "A6",
      "titel": "Servos kalibrieren und beschriften",
      "mal": 18,
-     "status": "wartet",
-     "wartet_auf": "Lehre + Kalibrier-Set gedruckt",
+     "status": "jetzt",
+     "wartet_auf": "",
      "teile": [
       [
        "lehre",
@@ -637,15 +646,16 @@
       "netzteil"
      ],
      "tun": [
-      "Servo in die passende Lehre stellen, Abtrieb oben, 4 M3 von unten in die U-Schlitze.",
-      "Scheibenhalter über die Gehäusebreite, Winkelscheibe darauf (Loch über dem Sockel Ø 15,9).",
-      "Zeiger umgedreht auf den Zahnkranz, M3 in die Welle.",
-      "Netzteil 6,0 V, Strom auf 1,0 A begrenzen; mit dem Servotester den Puls für −90° und +90° suchen, notieren.",
-      "Servo beschriften (Bein, Gelenk) und die Werte in die Liste."
+      "Servo in die 48,0er-Lehre, Abtrieb oben; Scheibenhalter + Winkelscheibe drauf, Zeiger auf den Zahnkranz.",
+      "Netzteil 6,0 V, Strom auf 1,0 A; Servotester dran. Oszilloskop per USB am Mac, CH1 an die Signalleitung, Masse an Minus.",
+      "werkzeug/kalibrieren.py starten (mit dem Python der Werkstatt) – zuerst die 6 Hüftservos B1-coxa … B6-coxa.",
+      "Zeiger auf −60°, 0°, +60° drehen, jeweils Enter: das Oszilloskop misst die Pulsbreite. Werte in docs/kalibrierung/servos.csv.",
+      "Servo mit Klebeband beschriften (Bein, Gelenk)."
      ],
      "warum": "Baugleiche Servos reagieren verschieden auf denselben Puls. calibrate.py der Vorlage speichert je Servo die Pulse für −90/0/+90° – die Mitte ist der Mittelwert, ein schief aufgesetzter Zeiger stört also nicht.",
      "fallen": [
-      "Tester liefert nur 800–2200 µs – reicht das nicht für ±90°, später über die Servo2040 (calibrate.py) nachkalibrieren."
+      "Der Tester liefert nur 800–2200 µs; ±90° bräuchte 500/2500 µs. Darum ±60°, das Werkzeug rechnet Mitte und µs/° und die ±90°-Werte aus.",
+      "Ohne Oszilloskop: --ohne-oszi (Werte von Hand)."
      ],
      "pruefen": [
       "18 Wertepaare, jeder Servo beschriftet."
@@ -1156,9 +1166,9 @@
       "inbus"
      ],
      "tun": [
-      "Servos von unten in die sechs Fenster, Horn zeigt nach unten.",
-      "Die Laschen, die NICHT unter der Versteifung liegen, festschrauben: 12 Schrauben (8 × M3×8, 4 × M3×10 – die Lochtiefe ist verschieden, die Liste unten zeigt welche wo).",
-      "Die übrigen 12 Laschenlöcher bleiben frei – dort schraubt in C3 die untere Versteifung durch."
+      "Servos von unten in die sechs Fenster (21 × 43 mm), Horn zeigt nach unten.",
+      "Nur die blauen Laschenlöcher verschrauben: M3×10 in Nr 12, 17, 23, 30; M3×8 in Nr 11, 18, 19, 20, 24, 29, 31, 32 (Lochtiefe verschieden).",
+      "Lila und rote Löcher bleiben frei – dort schraubt in C3 die untere Versteifung durch (erst nach den Beinen, weil Halter B von unten aufs Horn muss)."
      ],
      "warum": "Die Hüftservos drehen die Beine nach vorn und hinten.",
      "fallen": [
@@ -1319,12 +1329,16 @@
       "inbus"
      ],
      "tun": [
-      "Versteifung von oben auf die Servos.",
-      "4 × M3×10 von oben in die Senkungen der Versteifung, bis in die ruthex-Einsätze der Grundplatte.",
-      "Beim Deck (D1) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt."
+      "Opferrippen aus den Fenstern mit dem Seitenschneider herausknipsen (die geriffelte Füllung).",
+      "Erst wenn alle 6 Hüftservos sitzen: Versteifung von oben auf die Servos setzen (Zinken neben die mittleren Servos, V-Kerben um die Ecken der schrägen).",
+      "Unter jeden der 4 Schraubpunkte (Einsätze Nr 5–8) 1,2 mm Abstand legen: zwei M3-Unterlegscheiben oder gedruckte Distanzscheibe Ø 6,4/3,4 × 1,2.",
+      "4 × M3×10 von oben, nur so fest, dass die Versteifung auf den Servos anliegt.",
+      "Beim Deck (D3) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt (Abstand bleibt drin)."
      ],
-     "warum": "Sie klemmt die Servos von oben – zusammen mit der unteren wird der Körper steif.",
+     "warum": "Sie klemmt die Hüftservos von oben – zusammen mit der unteren wird der Körper steif. In der Vorlage klemmt sie zusätzlich die Elektronikplatte (4,5 mm, für Pi/Servo2040) auf die Grundplatte: daher die Auflagen und Schlitze an ihrer Unterseite. Bei uns ersetzt das Deck V3 diese Platte.",
      "fallen": [
+      "Ohne Elektronikplatte schwebt die Versteifung an den Schraubpunkten 1,2 mm über der Grundplatte (z 15,2 gegen 14,0) – ohne Abstand biegt sie sich beim Festziehen.",
+      "Die Schlitze bleiben leer; nichts von uns ragt hinein (Hüfte ±40° geprüft).",
       "Die Senkungen nehmen den Schraubenkopf ganz auf; später stehen dort die Hülsen des Decks."
      ],
      "pruefen": [

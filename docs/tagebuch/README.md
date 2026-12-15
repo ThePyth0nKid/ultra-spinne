@@ -18,3 +18,4 @@ Lektionen, und wer die Spinne nachbaut, sieht, warum etwas so ist, wie es ist.
 
 - [2026-12-13](2026-12-13.md): Servo vermessen, Lehren und Kalibrier-Set, Jetson-Deck V2, Bauanleitung
 - [2026-12-14](2026-12-14.md): Deck, Kalibrier-Set und obere Versteifung gedruckt, ruthex als Standard, Lehre 48,0, Grundplatte, Fuß-Befund und Umbau auf Zapfen, Logo, README fürs öffentliche Repo
+- [2026-12-15](2026-12-15.md): Deck V3, Fuß geteilt (Welle 11), Gesamtprüfung mit Servo-Vergleich (Joch gesperrt), Grundplatten-Einsätze, Versteifung erklärt, Abendernte, Rohschnitt Tag 3

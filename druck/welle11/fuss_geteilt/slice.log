@@ -1,0 +1,1 @@
+[2026-12-15 13:03:55.737424] [0x00000001f405dd80] [error]   [GCodeProcessor.cpp:6045 process_T] Invalid T command (T65535).

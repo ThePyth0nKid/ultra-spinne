@@ -15,7 +15,7 @@ Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jed
 - **E Hülle und Kopf** – Vorderkörper, Hinterleib, Schwenk-Neige-Kopf, Riss-Licht: [E1](#e1-rumpf-und-kopf)
 - **F Inbetriebnahme** – Kalibrierwerte, Aufstehen, erster Schritt: [F1](#f1-kalibrierwerte-eintragen-und-aufstehen)
 
-**Jetzt möglich:** A2 Muttern in den Femur, A3 Muttern in die Tibia
+**Jetzt möglich:** A2 Muttern in den Femur, A3 Muttern in die Tibia, A5 Muttern in die Grundplatte, A6 Servos kalibrieren und beschriften
 
 ## Druckteile
 
@@ -63,8 +63,8 @@ Hexapod nach H-0996 (ggldnl) mit 40-kg-Servos, Jetson-Kopf und eigenem Fuß. Jed
 | Senkschraube M3×16 (DIN 7991) – nur für den Vorlage-Akkuhalter | 4 | muss noch gekauft werden |
 | Senkschraube M3×12 (DIN 7991) | 12 | gekauft, liegt bereit |
 | Zylinderschraube M3×35 (DIN 912, Deck → Grundplatte) – berechnet 14.12.: Klemmlänge 29,4 mm (Deck 2,8 + Hülse 19,4 + Versteifung bis Grundplatte), 5,6 mm im ruthex-Einsatz | 4 | muss noch gekauft werden |
-| Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3) – 300er-Set | 212 | gekauft, liegt bereit |
-| Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0) – für unsere eigenen Teile | – | gekauft, liegt bereit |
+| Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3) – 300er-Set, NUR Femur/Tibia (Ø 4,5) – nie in Ø 4,0 | 180 | gekauft, liegt bereit |
+| Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0) – Tüte 100 Stück (Werkstatt-Foto 111), 400 nachbestellt 14.12.; Grundplatte 32, Halter A je 6 | 32 | gekauft, liegt bereit |
 | Kugellager F686ZZ – 12 (Vorlage-Hinweis) bis 18 (Vorlage-Stückliste) | 12 | muss noch gekauft werden |
 | Servohorn 25T aus dem Hebelset – Werkstatt-Teil 47; Hornschrauben am Bau klären | 18 | gekauft, liegt bereit |
 | Stahlstange 2 mm (Fuß) | 6 | gekauft, liegt bereit |
@@ -190,26 +190,38 @@ Status: **wartet auf Halter A gedruckt** · **18×**
 
 ### A5 Muttern in die Grundplatte
 
-Status: **wartet auf Grundplatte gedruckt**
+Status: **jetzt möglich**
 
-<img src="bilder/teile/base.jpg" width="720">
+<img src="bilder/schritte/A5.jpg" width="720">
+<img src="bilder/nah/A5_1_ruthex.jpg" width="360">
+<img src="bilder/nah/A5_2_kisten.jpg" width="360">
+<img src="bilder/nah/A5_3_oben.jpg" width="360">
 
-**Du brauchst:** 1 × Grundplatte; 32 × Einschmelzmutter M3, 5 mm außen (für Löcher Ø 4,5 / 4,3); Werkzeug: Lötstation YIHUA mit Einschmelzspitze
+**Du brauchst:** 1 × Grundplatte; 32 × Einschmelzmutter ruthex RX-M3×5,7 (für Löcher Ø 4,0); Werkzeug: Lötstation YIHUA mit Einschmelzspitze
 
 **Was du tust:**
 
-1. Platte umdrehen: 28 Muttern von UNTEN (Servolaschen und Versteifung).
-2. Platte wenden: 4 Muttern von oben.
+1. Nur ruthex-Einsätze aus der Tüte (RX-M3×5,7, Loch Ø 4,0) – NICHT das bunte 300er-Kit (das ist für die Ø-4,5-Löcher von Femur/Tibia).
+2. Platte über die LANGE Seite umdrehen (vorne bleibt vorne): 28 Einsätze von unten, Nummern laut Lageplan.
+3. Nr 1–4 (orange): Loch nur 6,0 tief → Einsatz bündig, nicht tiefer drücken.
+4. Nr 26 und 27 (rot): nur 0,45 mm Wand zum Servofenster → Spitze gerade, ohne Druck einsinken lassen.
+5. Platte wenden: 4 Einsätze von oben (Nr 5–8, grün; dort hält später die Deck-Kette).
 
 **Warum:** Die Hüftservos hängen von unten in der Platte, ihre Laschen und die untere Versteifung schrauben von unten hinein.
 
+**Fallen:**
+
+- ⚠️ Kit-Einsätze (5 mm außen) sprengen die Ø-4,0-Löcher.
+- ⚠️ Ein überstehender Einsatz kippt den Servo oder die Versteifung.
+
 **Prüfen:**
 
-- [ ] 32 Muttern, alle bündig; keine Mutter steht über (sonst liegt der Servo schief).
+- [ ] 32 Einsätze, alle bündig, keiner steht über.
+- [ ] 26/27 ohne Riss zum Servofenster (sonst egal: dort klemmt später die Versteifung).
 
 ### A6 Servos kalibrieren und beschriften
 
-Status: **wartet auf Lehre + Kalibrier-Set gedruckt** · **18×**
+Status: **jetzt möglich** · **18×**
 
 <img src="bilder/teile/winkelscheibe.jpg" width="720">
 
@@ -217,17 +229,18 @@ Status: **wartet auf Lehre + Kalibrier-Set gedruckt** · **18×**
 
 **Was du tust:**
 
-1. Servo in die passende Lehre stellen, Abtrieb oben, 4 M3 von unten in die U-Schlitze.
-2. Scheibenhalter über die Gehäusebreite, Winkelscheibe darauf (Loch über dem Sockel Ø 15,9).
-3. Zeiger umgedreht auf den Zahnkranz, M3 in die Welle.
-4. Netzteil 6,0 V, Strom auf 1,0 A begrenzen; mit dem Servotester den Puls für −90° und +90° suchen, notieren.
-5. Servo beschriften (Bein, Gelenk) und die Werte in die Liste.
+1. Servo in die 48,0er-Lehre, Abtrieb oben; Scheibenhalter + Winkelscheibe drauf, Zeiger auf den Zahnkranz.
+2. Netzteil 6,0 V, Strom auf 1,0 A; Servotester dran. Oszilloskop per USB am Mac, CH1 an die Signalleitung, Masse an Minus.
+3. werkzeug/kalibrieren.py starten (mit dem Python der Werkstatt) – zuerst die 6 Hüftservos B1-coxa … B6-coxa.
+4. Zeiger auf −60°, 0°, +60° drehen, jeweils Enter: das Oszilloskop misst die Pulsbreite. Werte in docs/kalibrierung/servos.csv.
+5. Servo mit Klebeband beschriften (Bein, Gelenk).
 
 **Warum:** Baugleiche Servos reagieren verschieden auf denselben Puls. calibrate.py der Vorlage speichert je Servo die Pulse für −90/0/+90° – die Mitte ist der Mittelwert, ein schief aufgesetzter Zeiger stört also nicht.
 
 **Fallen:**
 
-- ⚠️ Tester liefert nur 800–2200 µs – reicht das nicht für ±90°, später über die Servo2040 (calibrate.py) nachkalibrieren.
+- ⚠️ Der Tester liefert nur 800–2200 µs; ±90° bräuchte 500/2500 µs. Darum ±60°, das Werkzeug rechnet Mitte und µs/° und die ±90°-Werte aus.
+- ⚠️ Ohne Oszilloskop: --ohne-oszi (Werte von Hand).
 
 **Prüfen:**
 
@@ -513,9 +526,9 @@ Status: **wartet auf A5, A6**
 
 **Was du tust:**
 
-1. Servos von unten in die sechs Fenster, Horn zeigt nach unten.
-2. Die Laschen, die NICHT unter der Versteifung liegen, festschrauben: 12 Schrauben (8 × M3×8, 4 × M3×10 – die Lochtiefe ist verschieden, die Liste unten zeigt welche wo).
-3. Die übrigen 12 Laschenlöcher bleiben frei – dort schraubt in C3 die untere Versteifung durch.
+1. Servos von unten in die sechs Fenster (21 × 43 mm), Horn zeigt nach unten.
+2. Nur die blauen Laschenlöcher verschrauben: M3×10 in Nr 12, 17, 23, 30; M3×8 in Nr 11, 18, 19, 20, 24, 29, 31, 32 (Lochtiefe verschieden).
+3. Lila und rote Löcher bleiben frei – dort schraubt in C3 die untere Versteifung durch (erst nach den Beinen, weil Halter B von unten aufs Horn muss).
 
 **Warum:** Die Hüftservos drehen die Beine nach vorn und hinten.
 
@@ -601,6 +614,7 @@ Status: **wartet auf C3**
 
 <img src="bilder/schritte/C4.jpg" width="720">
 <img src="bilder/nah/C4_1.jpg" width="360">
+<img src="bilder/nah/C4_2_schnitt.jpg" width="360">
 
 3D mit Zusammenbau-Animation: [`3d/C4.glb`](3d/C4.glb)
 
@@ -608,14 +622,18 @@ Status: **wartet auf C3**
 
 **Was du tust:**
 
-1. Versteifung von oben auf die Servos.
-2. 4 × M3×10 von oben in die Senkungen der Versteifung, bis in die ruthex-Einsätze der Grundplatte.
-3. Beim Deck (D1) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt.
+1. Opferrippen aus den Fenstern mit dem Seitenschneider herausknipsen (die geriffelte Füllung).
+2. Erst wenn alle 6 Hüftservos sitzen: Versteifung von oben auf die Servos setzen (Zinken neben die mittleren Servos, V-Kerben um die Ecken der schrägen).
+3. Unter jeden der 4 Schraubpunkte (Einsätze Nr 5–8) 1,2 mm Abstand legen: zwei M3-Unterlegscheiben oder gedruckte Distanzscheibe Ø 6,4/3,4 × 1,2.
+4. 4 × M3×10 von oben, nur so fest, dass die Versteifung auf den Servos anliegt.
+5. Beim Deck (D3) kommen diese 4 Schrauben einzeln wieder heraus und werden durch lange M3×35 ersetzt (Abstand bleibt drin).
 
-**Warum:** Sie klemmt die Servos von oben – zusammen mit der unteren wird der Körper steif.
+**Warum:** Sie klemmt die Hüftservos von oben – zusammen mit der unteren wird der Körper steif. In der Vorlage klemmt sie zusätzlich die Elektronikplatte (4,5 mm, für Pi/Servo2040) auf die Grundplatte: daher die Auflagen und Schlitze an ihrer Unterseite. Bei uns ersetzt das Deck V3 diese Platte.
 
 **Fallen:**
 
+- ⚠️ Ohne Elektronikplatte schwebt die Versteifung an den Schraubpunkten 1,2 mm über der Grundplatte (z 15,2 gegen 14,0) – ohne Abstand biegt sie sich beim Festziehen.
+- ⚠️ Die Schlitze bleiben leer; nichts von uns ragt hinein (Hüfte ±40° geprüft).
 - ⚠️ Die Senkungen nehmen den Schraubenkopf ganz auf; später stehen dort die Hülsen des Decks.
 
 **Prüfen:**

@@ -1,0 +1,425 @@
+{
+ "pitch_mm": 0.5,
+ "funde": [
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 381.8,
+   "qy3240mg_mm3": 623.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 58.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 191.0,
+   "qy3240mg_mm3": 312.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "leg_1_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 7.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "leg_1_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 191.2,
+   "qy3240mg_mm3": 225.4,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_femur_motor__MG996R",
+   "teil": "leg_1_femur__femur",
+   "mg996r_mm3": 320.2,
+   "qy3240mg_mm3": 619.1,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_femur_motor__MG996R",
+   "teil": "leg_1_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 10.0,
+   "qy3240mg_mm3": 1.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_1_tibia_motor__MG996R",
+   "teil": "leg_1_femur__femur",
+   "mg996r_mm3": 238.0,
+   "qy3240mg_mm3": 540.6,
+   "neu": true
+  },
+  {
+   "servo": "leg_1_tibia_motor__MG996R",
+   "teil": "leg_1_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 10.0,
+   "qy3240mg_mm3": 2.8,
+   "neu": false
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 202.6,
+   "qy3240mg_mm3": 205.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 51.9,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 126.1,
+   "qy3240mg_mm3": 203.8,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "leg_2_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 8.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "leg_2_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.6,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 231.4,
+   "qy3240mg_mm3": 238.8,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_femur_motor__MG996R",
+   "teil": "leg_2_femur__femur",
+   "mg996r_mm3": 228.4,
+   "qy3240mg_mm3": 521.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_femur_motor__MG996R",
+   "teil": "leg_2_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 7.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_2_tibia_motor__MG996R",
+   "teil": "leg_2_femur__femur",
+   "mg996r_mm3": 225.2,
+   "qy3240mg_mm3": 518.1,
+   "neu": true
+  },
+  {
+   "servo": "leg_2_tibia_motor__MG996R",
+   "teil": "leg_2_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 7.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 381.4,
+   "qy3240mg_mm3": 622.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 58.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 191.4,
+   "qy3240mg_mm3": 311.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "leg_3_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 7.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "leg_3_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 187.9,
+   "qy3240mg_mm3": 222.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_femur_motor__MG996R",
+   "teil": "leg_3_femur__femur",
+   "mg996r_mm3": 313.6,
+   "qy3240mg_mm3": 609.2,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_femur_motor__MG996R",
+   "teil": "leg_3_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 48.0,
+   "qy3240mg_mm3": 9.9,
+   "neu": false
+  },
+  {
+   "servo": "leg_3_tibia_motor__MG996R",
+   "teil": "leg_3_femur__femur",
+   "mg996r_mm3": 243.9,
+   "qy3240mg_mm3": 539.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_3_tibia_motor__MG996R",
+   "teil": "leg_3_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 47.4,
+   "qy3240mg_mm3": 9.9,
+   "neu": false
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 381.9,
+   "qy3240mg_mm3": 623.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 58.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 191.4,
+   "qy3240mg_mm3": 312.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "leg_4_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 7.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "leg_4_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 187.9,
+   "qy3240mg_mm3": 222.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_femur_motor__MG996R",
+   "teil": "leg_4_femur__femur",
+   "mg996r_mm3": 320.2,
+   "qy3240mg_mm3": 619.1,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_femur_motor__MG996R",
+   "teil": "leg_4_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 10.0,
+   "qy3240mg_mm3": 1.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_4_tibia_motor__MG996R",
+   "teil": "leg_4_femur__femur",
+   "mg996r_mm3": 238.0,
+   "qy3240mg_mm3": 540.6,
+   "neu": true
+  },
+  {
+   "servo": "leg_4_tibia_motor__MG996R",
+   "teil": "leg_4_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 10.0,
+   "qy3240mg_mm3": 2.8,
+   "neu": false
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 202.6,
+   "qy3240mg_mm3": 205.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 51.9,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 126.4,
+   "qy3240mg_mm3": 203.8,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "leg_5_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 8.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "leg_5_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.6,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 179.6,
+   "qy3240mg_mm3": 238.8,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_femur_motor__MG996R",
+   "teil": "leg_5_femur__femur",
+   "mg996r_mm3": 228.4,
+   "qy3240mg_mm3": 521.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_femur_motor__MG996R",
+   "teil": "leg_5_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 7.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_5_tibia_motor__MG996R",
+   "teil": "leg_5_femur__femur",
+   "mg996r_mm3": 225.2,
+   "qy3240mg_mm3": 518.1,
+   "neu": true
+  },
+  {
+   "servo": "leg_5_tibia_motor__MG996R",
+   "teil": "leg_5_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 7.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "base__base",
+   "mg996r_mm3": 381.5,
+   "qy3240mg_mm3": 622.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "battery_mount__battery_mount",
+   "mg996r_mm3": 58.4,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "bottom_stiffeners__bottom_stiffeners",
+   "mg996r_mm3": 191.1,
+   "qy3240mg_mm3": 311.9,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "leg_6_coxa_bracket_A__bracket_A",
+   "mg996r_mm3": 7.2,
+   "qy3240mg_mm3": 0.0,
+   "neu": false
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "leg_6_tibia__fuss_rahmen",
+   "mg996r_mm3": 0.0,
+   "qy3240mg_mm3": 9.5,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_coxa_motor__MG996R",
+   "teil": "top_stiffeners__top_stiffeners",
+   "mg996r_mm3": 191.2,
+   "qy3240mg_mm3": 225.4,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_femur_motor__MG996R",
+   "teil": "leg_6_femur__femur",
+   "mg996r_mm3": 313.6,
+   "qy3240mg_mm3": 609.2,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_femur_motor__MG996R",
+   "teil": "leg_6_femur_bracket_A__bracket_A",
+   "mg996r_mm3": 48.0,
+   "qy3240mg_mm3": 9.9,
+   "neu": false
+  },
+  {
+   "servo": "leg_6_tibia_motor__MG996R",
+   "teil": "leg_6_femur__femur",
+   "mg996r_mm3": 243.9,
+   "qy3240mg_mm3": 539.0,
+   "neu": true
+  },
+  {
+   "servo": "leg_6_tibia_motor__MG996R",
+   "teil": "leg_6_tibia_bracket_A__bracket_A",
+   "mg996r_mm3": 47.4,
+   "qy3240mg_mm3": 9.9,
+   "neu": false
+  }
+ ]
+}
